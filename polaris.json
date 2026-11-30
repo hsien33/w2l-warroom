@@ -1,11 +1,11 @@
 {
  "status": "ok",
- "generatedAt": "2026-11-30 01:44",
- "updated": "2026-11-30 01:44 台北",
+ "generatedAt": "2026-11-30 08:05",
+ "updated": "2026-11-30 08:05 台北",
  "yesterday_date": "2026-11-29",
  "yesterday": {
-  "users": 11,
-  "pv": 19,
+  "users": 12,
+  "pv": 20,
   "events": {
    "cta_click": 1
   },
@@ -15,7 +15,7 @@
     "events": {}
    },
    "wealth": {
-    "users": 11,
+    "users": 12,
     "events": {
      "cta_click": 1
     }
@@ -23,13 +23,13 @@
   }
  },
  "d7": {
-  "users": 76,
-  "pv": 112,
+  "users": 77,
+  "pv": 113,
   "events": {
    "cta_click": 1,
+   "magnet_delivered": 1,
    "tool_engaged": 3,
-   "tool_result": 3,
-   "magnet_delivered": 1
+   "tool_result": 3
   },
   "sites": {
    "grow": {
@@ -39,7 +39,7 @@
     }
    },
    "wealth": {
-    "users": 72,
+    "users": 73,
     "events": {
      "cta_click": 1,
      "tool_engaged": 3,
@@ -49,15 +49,15 @@
   }
  },
  "d30": {
-  "users": 264,
-  "pv": 419,
+  "users": 265,
+  "pv": 420,
   "events": {
+   "cta_click": 1,
    "tool_engaged": 12,
    "tool_result": 12,
-   "outbound_placement": 1,
    "email_signup": 4,
    "magnet_delivered": 5,
-   "cta_click": 1
+   "outbound_placement": 1
   },
   "sites": {
    "grow": {
@@ -65,19 +65,19 @@
     "events": {
      "tool_engaged": 4,
      "tool_result": 4,
-     "outbound_placement": 1,
+     "email_signup": 1,
      "magnet_delivered": 2,
-     "email_signup": 1
+     "outbound_placement": 1
     }
    },
    "wealth": {
-    "users": 241,
+    "users": 242,
     "events": {
-     "email_signup": 3,
-     "magnet_delivered": 3,
+     "cta_click": 1,
      "tool_engaged": 8,
      "tool_result": 8,
-     "cta_click": 1
+     "email_signup": 3,
+     "magnet_delivered": 3
     }
    }
   }
@@ -108,13 +108,13 @@
   "wealth": [
    {
     "step": "到站(活躍)",
-    "count": 72,
+    "count": 73,
     "rate": null
    },
    {
     "step": "用了工具",
     "count": 3,
-    "rate": 4.2
+    "rate": 4.1
    },
    {
     "step": "Email訂閱",
@@ -133,8 +133,8 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 349,
-   "users": 228,
+   "sessions": 352,
+   "users": 231,
    "signups": 0
   },
   {
@@ -350,7 +350,7 @@
   },
   {
    "date": "2026-11-29",
-   "users": 11,
+   "users": 12,
    "signups": 0
   }
  ],
@@ -503,19 +503,19 @@
      },
      {
       "date": "2026-11-30",
-      "users": 0
+      "users": 1
      }
     ],
-    "today": 0,
+    "today": 1,
     "d7": 6,
     "d30": 18,
     "d7_prev": 5,
-    "pv30": 22,
+    "pv30": 23,
     "outbound": [],
     "channels": [
      {
       "ch": "Direct",
-      "users": 10
+      "users": 11
      },
      {
       "ch": "Referral",
@@ -2063,7 +2063,7 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 228,
+    "users": 231,
     "signups": 0
    },
    {
@@ -2086,7 +2086,7 @@
   "cards": [
    {
     "level": "red",
-    "what": "這 7 天有 76 個訪客，但 0 人留 Email",
+    "what": "這 7 天有 77 個訪客，但 0 人留 Email",
     "why": "訂閱入口可能壞了，或磁鐵完全沒吸引力",
     "action": "先測訂閱表單能不能送出",
     "link": "https://grow.walk2light.com/"
@@ -2127,7 +2127,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 178,
+     "users": 181,
      "signups": 0
     },
     {
@@ -2217,8 +2217,8 @@
     {
      "name": "深度文章",
      "path": "/articles/",
-     "views": 24,
-     "users": 25
+     "views": 26,
+     "users": 27
     },
     {
      "name": "從 0 到 1 學習地圖",
@@ -2547,7 +2547,7 @@
     },
     {
      "date": "2026-11-29",
-     "users": 11,
+     "users": 12,
      "signups": 0
     }
    ]
@@ -2566,8 +2566,8 @@
     "signups30": 3,
     "signups7": 0,
     "signupsY": 0,
-    "users30": 241,
-    "users7": 72,
+    "users30": 242,
+    "users7": 73,
     "rate7": 0.0
    }
   }
