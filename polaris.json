@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-11-30 08:05",
- "updated": "2026-11-30 08:05 台北",
+ "generatedAt": "2026-11-30 16:08",
+ "updated": "2026-11-30 16:08 台北",
  "yesterday_date": "2026-11-29",
  "yesterday": {
   "users": 12,
@@ -26,8 +26,8 @@
   "users": 77,
   "pv": 113,
   "events": {
-   "cta_click": 1,
    "magnet_delivered": 1,
+   "cta_click": 1,
    "tool_engaged": 3,
    "tool_result": 3
   },
@@ -52,12 +52,12 @@
   "users": 265,
   "pv": 420,
   "events": {
-   "cta_click": 1,
    "tool_engaged": 12,
    "tool_result": 12,
-   "email_signup": 4,
+   "outbound_placement": 1,
    "magnet_delivered": 5,
-   "outbound_placement": 1
+   "email_signup": 4,
+   "cta_click": 1
   },
   "sites": {
    "grow": {
@@ -65,19 +65,19 @@
     "events": {
      "tool_engaged": 4,
      "tool_result": 4,
-     "email_signup": 1,
+     "outbound_placement": 1,
      "magnet_delivered": 2,
-     "outbound_placement": 1
+     "email_signup": 1
     }
    },
    "wealth": {
     "users": 242,
     "events": {
-     "cta_click": 1,
      "tool_engaged": 8,
      "tool_result": 8,
      "email_signup": 3,
-     "magnet_delivered": 3
+     "magnet_delivered": 3,
+     "cta_click": 1
     }
    }
   }
@@ -133,8 +133,8 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 352,
-   "users": 231,
+   "sessions": 363,
+   "users": 233,
    "signups": 0
   },
   {
@@ -154,19 +154,19 @@
    "signups": 0
   },
   {
-   "source": "(not set)",
-   "medium": "(not set)",
-   "campaign": "(not set)",
-   "sessions": 8,
-   "users": 8,
-   "signups": 0
-  },
-  {
    "source": "hsien33.github.io",
    "medium": "referral",
    "campaign": "(referral)",
    "sessions": 8,
    "users": 1,
+   "signups": 0
+  },
+  {
+   "source": "(not set)",
+   "medium": "(not set)",
+   "campaign": "(not set)",
+   "sessions": 7,
+   "users": 7,
    "signups": 0
   },
   {
@@ -666,14 +666,14 @@
      },
      {
       "date": "2026-11-30",
-      "users": 0
+      "users": 1
      }
     ],
-    "today": 0,
+    "today": 1,
     "d7": 4,
     "d30": 16,
     "d7_prev": 4,
-    "pv30": 18,
+    "pv30": 19,
     "outbound": [],
     "channels": [
      {
@@ -819,19 +819,19 @@
      },
      {
       "date": "2026-11-30",
-      "users": 0
+      "users": 1
      }
     ],
-    "today": 0,
+    "today": 1,
     "d7": 3,
     "d30": 15,
     "d7_prev": 5,
-    "pv30": 14,
+    "pv30": 15,
     "outbound": [],
     "channels": [
      {
       "ch": "Direct",
-      "users": 14
+      "users": 15
      },
      {
       "ch": "Unassigned",
@@ -2063,12 +2063,12 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 231,
+    "users": 233,
     "signups": 0
    },
    {
     "label": "其他",
-    "users": 21,
+    "users": 20,
     "signups": 3
    },
    {
@@ -2127,7 +2127,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 181,
+     "users": 183,
      "signups": 0
     },
     {
@@ -2145,7 +2145,7 @@
     {
      "ch": "未分類",
      "raw": "Unassigned",
-     "users": 6,
+     "users": 5,
      "signups": 0
     },
     {
@@ -2197,21 +2197,21 @@
    ],
    "wealth": [
     {
+     "name": "一起變輕一點",
+     "path": "/Fitness_challenge/",
+     "views": 88,
+     "users": 5
+    },
+    {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
      "views": 82,
      "users": 77
     },
     {
-     "name": "一起變輕一點",
-     "path": "/Fitness_challenge/",
-     "views": 76,
-     "users": 5
-    },
-    {
      "name": "個人習慣分析",
      "path": "/Fitness_challenge/person.html",
-     "views": 62,
+     "views": 68,
      "users": 2
     },
     {
@@ -2223,8 +2223,8 @@
     {
      "name": "從 0 到 1 學習地圖",
      "path": "/start/",
-     "views": 24,
-     "users": 24
+     "views": 25,
+     "users": 25
     },
     {
      "name": "投資總是賠錢？因為你還在追那隻「狗」——40 年不敗的底層邏輯",
