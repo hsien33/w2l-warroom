@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-05 04:43",
- "updated": "2026-12-05 04:43 台北",
+ "generatedAt": "2026-12-05 10:52",
+ "updated": "2026-12-05 10:52 台北",
  "yesterday_date": "2026-12-04",
  "yesterday": {
   "users": 17,
@@ -30,8 +30,8 @@
   "events": {
    "tool_engaged": 1,
    "tool_result": 1,
-   "cta_click": 1,
-   "purchase_intent": 1
+   "purchase_intent": 1,
+   "cta_click": 1
   },
   "sites": {
    "grow": {
@@ -44,8 +44,8 @@
    "wealth": {
     "users": 92,
     "events": {
-     "cta_click": 1,
-     "purchase_intent": 1
+     "purchase_intent": 1,
+     "cta_click": 1
     }
    }
   }
@@ -54,13 +54,13 @@
   "users": 301,
   "pv": 461,
   "events": {
-   "email_signup": 3,
-   "magnet_delivered": 4,
    "tool_engaged": 12,
    "tool_result": 12,
-   "cta_click": 1,
    "outbound_placement": 1,
-   "purchase_intent": 1
+   "purchase_intent": 1,
+   "cta_click": 1,
+   "email_signup": 3,
+   "magnet_delivered": 4
   },
   "sites": {
    "grow": {
@@ -68,19 +68,19 @@
     "events": {
      "tool_engaged": 4,
      "tool_result": 4,
-     "magnet_delivered": 1,
-     "outbound_placement": 1
+     "outbound_placement": 1,
+     "magnet_delivered": 1
     }
    },
    "wealth": {
     "users": 280,
     "events": {
-     "email_signup": 3,
-     "magnet_delivered": 3,
+     "purchase_intent": 1,
      "tool_engaged": 8,
      "tool_result": 8,
      "cta_click": 1,
-     "purchase_intent": 1
+     "email_signup": 3,
+     "magnet_delivered": 3
     }
    }
   }
@@ -136,8 +136,16 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 400,
-   "users": 252,
+   "sessions": 410,
+   "users": 260,
+   "signups": 0
+  },
+  {
+   "source": "(not set)",
+   "medium": "(not set)",
+   "campaign": "(not set)",
+   "sessions": 14,
+   "users": 13,
    "signups": 0
   },
   {
@@ -147,14 +155,6 @@
    "sessions": 13,
    "users": 6,
    "signups": 3
-  },
-  {
-   "source": "(not set)",
-   "medium": "(not set)",
-   "campaign": "(not set)",
-   "sessions": 11,
-   "users": 10,
-   "signups": 0
   },
   {
    "source": "hsien33.github.io",
@@ -987,19 +987,19 @@
      },
      {
       "date": "2026-12-05",
-      "users": 0
+      "users": 1
      }
     ],
-    "today": 0,
+    "today": 1,
     "d7": 2,
     "d30": 12,
     "d7_prev": 2,
-    "pv30": 12,
+    "pv30": 13,
     "outbound": [],
     "channels": [
      {
       "ch": "Direct",
-      "users": 12
+      "users": 13
      }
     ],
     "engaged7": 0,
@@ -2073,12 +2073,12 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 252,
+    "users": 260,
     "signups": 0
    },
    {
     "label": "其他",
-    "users": 25,
+    "users": 28,
     "signups": 3
    },
    {
@@ -2131,13 +2131,13 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 214,
+     "users": 222,
      "signups": 0
     },
     {
      "ch": "未分類",
      "raw": "Unassigned",
-     "users": 8,
+     "users": 10,
      "signups": 0
     },
     {
@@ -2209,26 +2209,26 @@
     {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
-     "views": 103,
-     "users": 103
+     "views": 105,
+     "users": 105
     },
     {
      "name": "一起變輕一點",
      "path": "/Fitness_challenge/",
-     "views": 86,
+     "views": 87,
      "users": 5
     },
     {
      "name": "個人習慣分析",
      "path": "/Fitness_challenge/person.html",
-     "views": 61,
+     "views": 62,
      "users": 2
     },
     {
      "name": "深度文章",
      "path": "/articles/",
      "views": 32,
-     "users": 33
+     "users": 34
     },
     {
      "name": "從 0 到 1 學習地圖",
