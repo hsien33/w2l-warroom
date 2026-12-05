@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-05 10:52",
- "updated": "2026-12-05 10:52 台北",
+ "generatedAt": "2026-12-05 19:49",
+ "updated": "2026-12-05 19:49 台北",
  "yesterday_date": "2026-12-04",
  "yesterday": {
   "users": 17,
@@ -56,31 +56,31 @@
   "events": {
    "tool_engaged": 12,
    "tool_result": 12,
-   "outbound_placement": 1,
-   "purchase_intent": 1,
-   "cta_click": 1,
+   "magnet_delivered": 4,
    "email_signup": 3,
-   "magnet_delivered": 4
+   "purchase_intent": 1,
+   "outbound_placement": 1,
+   "cta_click": 1
   },
   "sites": {
    "grow": {
     "users": 21,
     "events": {
+     "magnet_delivered": 1,
      "tool_engaged": 4,
      "tool_result": 4,
-     "outbound_placement": 1,
-     "magnet_delivered": 1
+     "outbound_placement": 1
     }
    },
    "wealth": {
     "users": 280,
     "events": {
-     "purchase_intent": 1,
      "tool_engaged": 8,
      "tool_result": 8,
-     "cta_click": 1,
      "email_signup": 3,
-     "magnet_delivered": 3
+     "magnet_delivered": 3,
+     "purchase_intent": 1,
+     "cta_click": 1
     }
    }
   }
@@ -136,16 +136,16 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 410,
-   "users": 260,
+   "sessions": 440,
+   "users": 288,
    "signups": 0
   },
   {
    "source": "(not set)",
    "medium": "(not set)",
    "campaign": "(not set)",
-   "sessions": 14,
-   "users": 13,
+   "sessions": 17,
+   "users": 15,
    "signups": 0
   },
   {
@@ -1891,16 +1891,20 @@
      },
      {
       "date": "2026-12-05",
-      "users": 0
+      "users": 1
      }
     ],
-    "today": 0,
+    "today": 1,
     "d7": 0,
     "d30": 1,
     "d7_prev": 0,
-    "pv30": 1,
+    "pv30": 2,
     "outbound": [],
     "channels": [
+     {
+      "ch": "Direct",
+      "users": 1
+     },
      {
       "ch": "Organic Search",
       "users": 1
@@ -2073,12 +2077,12 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 260,
+    "users": 288,
     "signups": 0
    },
    {
     "label": "其他",
-    "users": 28,
+    "users": 30,
     "signups": 3
    },
    {
@@ -2131,13 +2135,13 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 222,
+     "users": 250,
      "signups": 0
     },
     {
      "ch": "未分類",
      "raw": "Unassigned",
-     "users": 10,
+     "users": 12,
      "signups": 0
     },
     {
@@ -2209,32 +2213,38 @@
     {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
-     "views": 105,
-     "users": 105
+     "views": 108,
+     "users": 107
     },
     {
      "name": "一起變輕一點",
      "path": "/Fitness_challenge/",
-     "views": 87,
+     "views": 89,
      "users": 5
     },
     {
      "name": "個人習慣分析",
      "path": "/Fitness_challenge/person.html",
-     "views": 62,
+     "views": 63,
      "users": 2
     },
     {
      "name": "深度文章",
      "path": "/articles/",
-     "views": 32,
-     "users": 34
+     "views": 33,
+     "users": 35
     },
     {
      "name": "從 0 到 1 學習地圖",
      "path": "/start/",
-     "views": 25,
-     "users": 25
+     "views": 27,
+     "users": 27
+    },
+    {
+     "name": "頁面搬家了",
+     "path": "/category/fire/mea",
+     "views": 16,
+     "users": 15
     },
     {
      "name": "投資總是賠錢？因為你還在追那隻「狗」——40 年不敗的底層邏輯",
@@ -2247,12 +2257,6 @@
      "path": "/about/",
      "views": 7,
      "users": 7
-    },
-    {
-     "name": "住在 3,000 萬的房子裡，卻不敢買貴一點的藥——退休現金流終極系",
-     "path": "/articles/ep09-retirement-endgame/",
-     "views": 5,
-     "users": 6
     }
    ]
   },
