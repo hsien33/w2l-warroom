@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-06 04:23",
- "updated": "2026-12-06 04:23 台北",
+ "generatedAt": "2026-12-06 10:17",
+ "updated": "2026-12-06 10:17 台北",
  "yesterday_date": "2026-12-05",
  "yesterday": {
   "users": 51,
@@ -22,9 +22,9 @@
   "users": 133,
   "pv": 168,
   "events": {
+   "purchase_intent": 1,
    "tool_engaged": 1,
    "tool_result": 1,
-   "purchase_intent": 1,
    "cta_click": 1
   },
   "sites": {
@@ -48,12 +48,12 @@
   "users": 347,
   "pv": 498,
   "events": {
+   "email_signup": 3,
+   "magnet_delivered": 4,
    "tool_engaged": 11,
    "tool_result": 11,
    "outbound_placement": 1,
    "purchase_intent": 1,
-   "email_signup": 3,
-   "magnet_delivered": 4,
    "cta_click": 1
   },
   "sites": {
@@ -62,18 +62,18 @@
     "events": {
      "tool_engaged": 4,
      "tool_result": 4,
-     "outbound_placement": 1,
-     "magnet_delivered": 1
+     "magnet_delivered": 1,
+     "outbound_placement": 1
     }
    },
    "wealth": {
     "users": 326,
     "events": {
-     "purchase_intent": 1,
      "email_signup": 3,
      "magnet_delivered": 3,
      "tool_engaged": 7,
      "tool_result": 7,
+     "purchase_intent": 1,
      "cta_click": 1
     }
    }
@@ -130,16 +130,16 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 444,
-   "users": 293,
+   "sessions": 469,
+   "users": 318,
    "signups": 0
   },
   {
    "source": "(not set)",
    "medium": "(not set)",
    "campaign": "(not set)",
-   "sessions": 19,
-   "users": 17,
+   "sessions": 20,
+   "users": 18,
    "signups": 0
   },
   {
@@ -824,19 +824,19 @@
      },
      {
       "date": "2026-12-06",
-      "users": 0
+      "users": 1
      }
     ],
-    "today": 0,
+    "today": 1,
     "d7": 3,
     "d30": 13,
     "d7_prev": 2,
-    "pv30": 13,
+    "pv30": 14,
     "outbound": [],
     "channels": [
      {
       "ch": "Direct",
-      "users": 13
+      "users": 14
      }
     ],
     "engaged7": 0,
@@ -973,19 +973,19 @@
      },
      {
       "date": "2026-12-06",
-      "users": 0
+      "users": 1
      }
     ],
-    "today": 0,
+    "today": 1,
     "d7": 3,
     "d30": 9,
     "d7_prev": 2,
-    "pv30": 8,
+    "pv30": 9,
     "outbound": [],
     "channels": [
      {
       "ch": "Direct",
-      "users": 7
+      "users": 8
      },
      {
       "ch": "Referral",
@@ -1130,19 +1130,19 @@
      },
      {
       "date": "2026-12-06",
-      "users": 0
+      "users": 1
      }
     ],
-    "today": 0,
+    "today": 1,
     "d7": 1,
     "d30": 4,
     "d7_prev": 1,
-    "pv30": 4,
+    "pv30": 5,
     "outbound": [],
     "channels": [
      {
       "ch": "Direct",
-      "users": 4
+      "users": 5
      }
     ],
     "engaged7": 0,
@@ -2222,12 +2222,12 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 293,
+    "users": 318,
     "signups": 0
    },
    {
     "label": "其他",
-    "users": 31,
+    "users": 32,
     "signups": 3
    },
    {
@@ -2280,13 +2280,13 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 257,
+     "users": 282,
      "signups": 0
     },
     {
      "ch": "未分類",
      "raw": "Unassigned",
-     "users": 14,
+     "users": 15,
      "signups": 0
     },
     {
@@ -2358,8 +2358,8 @@
     {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
-     "views": 107,
-     "users": 107
+     "views": 108,
+     "users": 108
     },
     {
      "name": "一起變輕一點",
@@ -2376,20 +2376,20 @@
     {
      "name": "深度文章",
      "path": "/articles/",
-     "views": 34,
-     "users": 36
+     "views": 35,
+     "users": 37
+    },
+    {
+     "name": "頁面搬家了",
+     "path": "/wp-json/oembed/1.0/embed",
+     "views": 32,
+     "users": 31
     },
     {
      "name": "從 0 到 1 學習地圖",
      "path": "/start/",
      "views": 26,
      "users": 26
-    },
-    {
-     "name": "頁面搬家了",
-     "path": "/category/fire/mea",
-     "views": 20,
-     "users": 19
     },
     {
      "name": "投資總是賠錢？因為你還在追那隻「狗」——40 年不敗的底層邏輯",
