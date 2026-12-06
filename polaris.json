@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-06 10:17",
- "updated": "2026-12-06 10:17 台北",
+ "generatedAt": "2026-12-06 19:45",
+ "updated": "2026-12-06 19:45 台北",
  "yesterday_date": "2026-12-05",
  "yesterday": {
   "users": 51,
@@ -22,10 +22,10 @@
   "users": 133,
   "pv": 168,
   "events": {
+   "cta_click": 1,
    "purchase_intent": 1,
    "tool_engaged": 1,
-   "tool_result": 1,
-   "cta_click": 1
+   "tool_result": 1
   },
   "sites": {
    "grow": {
@@ -38,8 +38,8 @@
    "wealth": {
     "users": 129,
     "events": {
-     "purchase_intent": 1,
-     "cta_click": 1
+     "cta_click": 1,
+     "purchase_intent": 1
     }
    }
   }
@@ -48,13 +48,13 @@
   "users": 347,
   "pv": 498,
   "events": {
-   "email_signup": 3,
-   "magnet_delivered": 4,
    "tool_engaged": 11,
    "tool_result": 11,
    "outbound_placement": 1,
-   "purchase_intent": 1,
-   "cta_click": 1
+   "email_signup": 3,
+   "magnet_delivered": 4,
+   "cta_click": 1,
+   "purchase_intent": 1
   },
   "sites": {
    "grow": {
@@ -62,19 +62,19 @@
     "events": {
      "tool_engaged": 4,
      "tool_result": 4,
-     "magnet_delivered": 1,
-     "outbound_placement": 1
+     "outbound_placement": 1,
+     "magnet_delivered": 1
     }
    },
    "wealth": {
     "users": 326,
     "events": {
-     "email_signup": 3,
-     "magnet_delivered": 3,
      "tool_engaged": 7,
      "tool_result": 7,
-     "purchase_intent": 1,
-     "cta_click": 1
+     "email_signup": 3,
+     "magnet_delivered": 3,
+     "cta_click": 1,
+     "purchase_intent": 1
     }
    }
   }
@@ -130,16 +130,16 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 469,
-   "users": 318,
+   "sessions": 492,
+   "users": 341,
    "signups": 0
   },
   {
    "source": "(not set)",
    "medium": "(not set)",
    "campaign": "(not set)",
-   "sessions": 20,
-   "users": 18,
+   "sessions": 16,
+   "users": 15,
    "signups": 0
   },
   {
@@ -1281,19 +1281,19 @@
      },
      {
       "date": "2026-12-06",
-      "users": 0
+      "users": 1
      }
     ],
-    "today": 0,
+    "today": 1,
     "d7": 1,
     "d30": 2,
     "d7_prev": 0,
-    "pv30": 2,
+    "pv30": 3,
     "outbound": [],
     "channels": [
      {
       "ch": "Direct",
-      "users": 1
+      "users": 2
      },
      {
       "ch": "Organic Search",
@@ -1738,19 +1738,23 @@
      },
      {
       "date": "2026-12-06",
-      "users": 0
+      "users": 1
      }
     ],
-    "today": 0,
+    "today": 1,
     "d7": 0,
     "d30": 4,
     "d7_prev": 2,
-    "pv30": 6,
+    "pv30": 7,
     "outbound": [],
     "channels": [
      {
       "ch": "Organic Search",
       "users": 3
+     },
+     {
+      "ch": "Direct",
+      "users": 1
      }
     ],
     "engaged7": 0,
@@ -2222,12 +2226,12 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 318,
+    "users": 341,
     "signups": 0
    },
    {
     "label": "其他",
-    "users": 32,
+    "users": 29,
     "signups": 3
    },
    {
@@ -2280,13 +2284,13 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 282,
+     "users": 305,
      "signups": 0
     },
     {
      "ch": "未分類",
      "raw": "Unassigned",
-     "users": 15,
+     "users": 13,
      "signups": 0
     },
     {
@@ -2358,8 +2362,8 @@
     {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
-     "views": 108,
-     "users": 108
+     "views": 112,
+     "users": 112
     },
     {
      "name": "一起變輕一點",
@@ -2374,16 +2378,16 @@
      "users": 2
     },
     {
+     "name": "頁面搬家了",
+     "path": "/wp-json/oembed/1.0/embed",
+     "views": 36,
+     "users": 35
+    },
+    {
      "name": "深度文章",
      "path": "/articles/",
      "views": 35,
      "users": 37
-    },
-    {
-     "name": "頁面搬家了",
-     "path": "/wp-json/oembed/1.0/embed",
-     "views": 32,
-     "users": 31
     },
     {
      "name": "從 0 到 1 學習地圖",
@@ -2394,14 +2398,14 @@
     {
      "name": "投資總是賠錢？因為你還在追那隻「狗」——40 年不敗的底層邏輯",
      "path": "/articles/ep01-foundation/",
-     "views": 12,
-     "users": 12
+     "views": 13,
+     "users": 13
     },
     {
-     "name": "關於 Jeff",
-     "path": "/about/",
-     "views": 7,
-     "users": 7
+     "name": "住在 3,000 萬的房子裡，卻不敢買貴一點的藥——退休現金流終極系",
+     "path": "/articles/ep09-retirement-endgame/",
+     "views": 8,
+     "users": 9
     }
    ]
   },
