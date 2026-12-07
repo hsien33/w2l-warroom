@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-07 04:24",
- "updated": "2026-12-07 04:24 台北",
+ "generatedAt": "2026-12-07 10:29",
+ "updated": "2026-12-07 10:29 台北",
  "yesterday_date": "2026-12-06",
  "yesterday": {
   "users": 53,
@@ -48,11 +48,11 @@
   "events": {
    "tool_engaged": 11,
    "tool_result": 11,
-   "email_signup": 3,
-   "magnet_delivered": 4,
-   "purchase_intent": 1,
+   "outbound_placement": 1,
    "cta_click": 1,
-   "outbound_placement": 1
+   "purchase_intent": 1,
+   "email_signup": 3,
+   "magnet_delivered": 4
   },
   "sites": {
    "grow": {
@@ -60,8 +60,8 @@
     "events": {
      "tool_engaged": 4,
      "tool_result": 4,
-     "magnet_delivered": 1,
-     "outbound_placement": 1
+     "outbound_placement": 1,
+     "magnet_delivered": 1
     }
    },
    "wealth": {
@@ -69,10 +69,10 @@
     "events": {
      "tool_engaged": 7,
      "tool_result": 7,
-     "email_signup": 3,
-     "magnet_delivered": 3,
+     "cta_click": 1,
      "purchase_intent": 1,
-     "cta_click": 1
+     "email_signup": 3,
+     "magnet_delivered": 3
     }
    }
   }
@@ -128,8 +128,8 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 484,
-   "users": 337,
+   "sessions": 490,
+   "users": 343,
    "signups": 0
   },
   {
@@ -152,8 +152,8 @@
    "source": "hsien33.github.io",
    "medium": "referral",
    "campaign": "(referral)",
-   "sessions": 8,
-   "users": 1,
+   "sessions": 9,
+   "users": 2,
    "signups": 0
   },
   {
@@ -194,6 +194,14 @@
    "campaign": "(referral)",
    "sessions": 3,
    "users": 1,
+   "signups": 0
+  },
+  {
+   "source": "sogou",
+   "medium": "organic",
+   "campaign": "(organic)",
+   "sessions": 3,
+   "users": 3,
    "signups": 0
   },
   {
@@ -661,19 +669,19 @@
      },
      {
       "date": "2026-12-07",
-      "users": 0
+      "users": 1
      }
     ],
-    "today": 0,
+    "today": 1,
     "d7": 4,
     "d30": 19,
     "d7_prev": 6,
-    "pv30": 23,
+    "pv30": 24,
     "outbound": [],
     "channels": [
      {
       "ch": "Direct",
-      "users": 12
+      "users": 13
      },
      {
       "ch": "Referral",
@@ -2222,12 +2230,12 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 337,
+    "users": 343,
     "signups": 0
    },
    {
     "label": "其他",
-    "users": 29,
+    "users": 33,
     "signups": 3
    },
    {
@@ -2280,7 +2288,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 305,
+     "users": 311,
      "signups": 0
     },
     {
@@ -2292,13 +2300,13 @@
     {
      "ch": "自然搜尋(Google)",
      "raw": "Organic Search",
-     "users": 7,
+     "users": 10,
      "signups": 0
     },
     {
      "ch": "別的網站連來",
      "raw": "Referral",
-     "users": 6,
+     "users": 7,
      "signups": 3
     },
     {
@@ -2358,8 +2366,8 @@
     {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
-     "views": 113,
-     "users": 113
+     "views": 117,
+     "users": 117
     },
     {
      "name": "一起變輕一點",
@@ -2388,8 +2396,8 @@
     {
      "name": "從 0 到 1 學習地圖",
      "path": "/start/",
-     "views": 26,
-     "users": 26
+     "views": 27,
+     "users": 27
     },
     {
      "name": "投資總是賠錢？因為你還在追那隻「狗」——40 年不敗的底層邏輯",
@@ -2398,10 +2406,10 @@
      "users": 12
     },
     {
-     "name": "住在 3,000 萬的房子裡，卻不敢買貴一點的藥——退休現金流終極系",
-     "path": "/articles/ep09-retirement-endgame/",
+     "name": "關於 Jeff",
+     "path": "/about/",
      "views": 8,
-     "users": 9
+     "users": 8
     }
    ]
   },
