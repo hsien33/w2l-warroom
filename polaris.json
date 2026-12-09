@@ -1,32 +1,26 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-09 13:39",
- "updated": "2026-12-09 13:39 台北",
- "yesterday_date": "2026-12-08",
+ "generatedAt": "2026-12-10 04:44",
+ "updated": "2026-12-10 04:44 台北",
+ "yesterday_date": "2026-12-09",
  "yesterday": {
-  "users": 19,
-  "pv": 22,
-  "events": {
-   "tool_engaged": 2,
-   "tool_result": 2
-  },
+  "users": 14,
+  "pv": 15,
+  "events": {},
   "sites": {
    "grow": {
     "users": 1,
-    "events": {
-     "tool_engaged": 2,
-     "tool_result": 2
-    }
+    "events": {}
    },
    "wealth": {
-    "users": 18,
+    "users": 13,
     "events": {}
    }
   }
  },
  "d7": {
-  "users": 186,
-  "pv": 196,
+  "users": 188,
+  "pv": 197,
   "events": {
    "tool_engaged": 3,
    "tool_result": 3,
@@ -41,7 +35,7 @@
     }
    },
    "wealth": {
-    "users": 182,
+    "users": 184,
     "events": {
      "purchase_intent": 1
     }
@@ -49,29 +43,29 @@
   }
  },
  "d30": {
-  "users": 419,
-  "pv": 569,
+  "users": 425,
+  "pv": 573,
   "events": {
    "tool_engaged": 13,
    "tool_result": 13,
-   "outbound_placement": 1,
    "email_signup": 3,
    "magnet_delivered": 4,
    "purchase_intent": 1,
-   "cta_click": 1
+   "cta_click": 1,
+   "outbound_placement": 1
   },
   "sites": {
    "grow": {
-    "users": 19,
+    "users": 18,
     "events": {
      "tool_engaged": 6,
      "tool_result": 6,
-     "outbound_placement": 1,
-     "magnet_delivered": 1
+     "magnet_delivered": 1,
+     "outbound_placement": 1
     }
    },
    "wealth": {
-    "users": 400,
+    "users": 407,
     "events": {
      "tool_engaged": 7,
      "tool_result": 7,
@@ -109,7 +103,7 @@
   "wealth": [
    {
     "step": "到站(活躍)",
-    "count": 182,
+    "count": 184,
     "rate": null
    },
    {
@@ -134,8 +128,8 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 504,
-   "users": 354,
+   "sessions": 503,
+   "users": 352,
    "signups": 0
   },
   {
@@ -179,14 +173,6 @@
    "signups": 0
   },
   {
-   "source": "bing",
-   "medium": "organic",
-   "campaign": "(organic)",
-   "sessions": 3,
-   "users": 3,
-   "signups": 0
-  },
-  {
    "source": "ig",
    "medium": "bio",
    "campaign": "magnet-talkrescue",
@@ -211,6 +197,14 @@
    "signups": 0
   },
   {
+   "source": "bing",
+   "medium": "organic",
+   "campaign": "(organic)",
+   "sessions": 2,
+   "users": 2,
+   "signups": 0
+  },
+  {
    "source": "facebook.com",
    "medium": "referral",
    "campaign": "(referral)",
@@ -228,11 +222,6 @@
   }
  ],
  "trend": [
-  {
-   "date": "2026-11-09",
-   "users": 8,
-   "signups": 0
-  },
   {
    "date": "2026-11-10",
    "users": 7,
@@ -377,6 +366,11 @@
    "date": "2026-12-08",
    "users": 19,
    "signups": 0
+  },
+  {
+   "date": "2026-12-09",
+   "users": 14,
+   "signups": 0
   }
  ],
  "lights": [
@@ -403,171 +397,10 @@
  "v2": {
   "tools": [
    {
-    "slug": "fire",
-    "site": "wealth",
-    "daily": [
-     {
-      "date": "2026-11-09",
-      "users": 0
-     },
-     {
-      "date": "2026-11-10",
-      "users": 1
-     },
-     {
-      "date": "2026-11-11",
-      "users": 1
-     },
-     {
-      "date": "2026-11-12",
-      "users": 0
-     },
-     {
-      "date": "2026-11-13",
-      "users": 0
-     },
-     {
-      "date": "2026-11-14",
-      "users": 0
-     },
-     {
-      "date": "2026-11-15",
-      "users": 0
-     },
-     {
-      "date": "2026-11-16",
-      "users": 0
-     },
-     {
-      "date": "2026-11-17",
-      "users": 1
-     },
-     {
-      "date": "2026-11-18",
-      "users": 0
-     },
-     {
-      "date": "2026-11-19",
-      "users": 0
-     },
-     {
-      "date": "2026-11-20",
-      "users": 0
-     },
-     {
-      "date": "2026-11-21",
-      "users": 0
-     },
-     {
-      "date": "2026-11-22",
-      "users": 0
-     },
-     {
-      "date": "2026-11-23",
-      "users": 0
-     },
-     {
-      "date": "2026-11-24",
-      "users": 0
-     },
-     {
-      "date": "2026-11-25",
-      "users": 0
-     },
-     {
-      "date": "2026-11-26",
-      "users": 0
-     },
-     {
-      "date": "2026-11-27",
-      "users": 0
-     },
-     {
-      "date": "2026-11-28",
-      "users": 2
-     },
-     {
-      "date": "2026-11-29",
-      "users": 0
-     },
-     {
-      "date": "2026-11-30",
-      "users": 0
-     },
-     {
-      "date": "2026-12-01",
-      "users": 0
-     },
-     {
-      "date": "2026-12-02",
-      "users": 1
-     },
-     {
-      "date": "2026-12-03",
-      "users": 1
-     },
-     {
-      "date": "2026-12-04",
-      "users": 1
-     },
-     {
-      "date": "2026-12-05",
-      "users": 0
-     },
-     {
-      "date": "2026-12-06",
-      "users": 1
-     },
-     {
-      "date": "2026-12-07",
-      "users": 0
-     },
-     {
-      "date": "2026-12-08",
-      "users": 2
-     },
-     {
-      "date": "2026-12-09",
-      "users": 0
-     }
-    ],
-    "today": 0,
-    "d7": 6,
-    "d30": 11,
-    "d7_prev": 2,
-    "pv30": 10,
-    "outbound": [],
-    "channels": [
-     {
-      "ch": "Direct",
-      "users": 9
-     },
-     {
-      "ch": "Referral",
-      "users": 1
-     },
-     {
-      "ch": "Unassigned",
-      "users": 1
-     }
-    ],
-    "engaged7": 0,
-    "result7": 0,
-    "emails30": 0,
-    "outbound30": 0,
-    "engage_rate": 0,
-    "finish_rate": null,
-    "badges": []
-   },
-   {
     "slug": "family-screen-pact",
     "site": "grow",
     "daily": [
      {
-      "date": "2026-11-09",
-      "users": 1
-     },
-     {
       "date": "2026-11-10",
       "users": 0
      },
@@ -685,6 +518,10 @@
      },
      {
       "date": "2026-12-09",
+      "users": 1
+     },
+     {
+      "date": "2026-12-10",
       "users": 0
      }
     ],
@@ -715,13 +552,166 @@
     ]
    },
    {
-    "slug": "fire-dashboard",
+    "slug": "fire",
     "site": "wealth",
     "daily": [
      {
-      "date": "2026-11-09",
+      "date": "2026-11-10",
       "users": 1
      },
+     {
+      "date": "2026-11-11",
+      "users": 1
+     },
+     {
+      "date": "2026-11-12",
+      "users": 0
+     },
+     {
+      "date": "2026-11-13",
+      "users": 0
+     },
+     {
+      "date": "2026-11-14",
+      "users": 0
+     },
+     {
+      "date": "2026-11-15",
+      "users": 0
+     },
+     {
+      "date": "2026-11-16",
+      "users": 0
+     },
+     {
+      "date": "2026-11-17",
+      "users": 1
+     },
+     {
+      "date": "2026-11-18",
+      "users": 0
+     },
+     {
+      "date": "2026-11-19",
+      "users": 0
+     },
+     {
+      "date": "2026-11-20",
+      "users": 0
+     },
+     {
+      "date": "2026-11-21",
+      "users": 0
+     },
+     {
+      "date": "2026-11-22",
+      "users": 0
+     },
+     {
+      "date": "2026-11-23",
+      "users": 0
+     },
+     {
+      "date": "2026-11-24",
+      "users": 0
+     },
+     {
+      "date": "2026-11-25",
+      "users": 0
+     },
+     {
+      "date": "2026-11-26",
+      "users": 0
+     },
+     {
+      "date": "2026-11-27",
+      "users": 0
+     },
+     {
+      "date": "2026-11-28",
+      "users": 2
+     },
+     {
+      "date": "2026-11-29",
+      "users": 0
+     },
+     {
+      "date": "2026-11-30",
+      "users": 0
+     },
+     {
+      "date": "2026-12-01",
+      "users": 0
+     },
+     {
+      "date": "2026-12-02",
+      "users": 1
+     },
+     {
+      "date": "2026-12-03",
+      "users": 1
+     },
+     {
+      "date": "2026-12-04",
+      "users": 1
+     },
+     {
+      "date": "2026-12-05",
+      "users": 0
+     },
+     {
+      "date": "2026-12-06",
+      "users": 1
+     },
+     {
+      "date": "2026-12-07",
+      "users": 0
+     },
+     {
+      "date": "2026-12-08",
+      "users": 2
+     },
+     {
+      "date": "2026-12-09",
+      "users": 0
+     },
+     {
+      "date": "2026-12-10",
+      "users": 0
+     }
+    ],
+    "today": 0,
+    "d7": 5,
+    "d30": 11,
+    "d7_prev": 3,
+    "pv30": 10,
+    "outbound": [],
+    "channels": [
+     {
+      "ch": "Direct",
+      "users": 9
+     },
+     {
+      "ch": "Referral",
+      "users": 1
+     },
+     {
+      "ch": "Unassigned",
+      "users": 1
+     }
+    ],
+    "engaged7": 0,
+    "result7": 0,
+    "emails30": 0,
+    "outbound30": 0,
+    "engage_rate": 0,
+    "finish_rate": null,
+    "badges": []
+   },
+   {
+    "slug": "fire-dashboard",
+    "site": "wealth",
+    "daily": [
      {
       "date": "2026-11-10",
       "users": 0
@@ -840,13 +830,17 @@
      },
      {
       "date": "2026-12-09",
+      "users": 1
+     },
+     {
+      "date": "2026-12-10",
       "users": 0
      }
     ],
     "today": 0,
-    "d7": 4,
+    "d7": 3,
     "d30": 21,
-    "d7_prev": 7,
+    "d7_prev": 9,
     "pv30": 25,
     "outbound": [],
     "channels": [
@@ -880,10 +874,6 @@
     "site": "wealth",
     "daily": [
      {
-      "date": "2026-11-09",
-      "users": 0
-     },
-     {
       "date": "2026-11-10",
       "users": 0
      },
@@ -1002,6 +992,10 @@
      {
       "date": "2026-12-09",
       "users": 0
+     },
+     {
+      "date": "2026-12-10",
+      "users": 0
      }
     ],
     "today": 0,
@@ -1028,10 +1022,6 @@
     "slug": "wealth-pyramid",
     "site": "wealth",
     "daily": [
-     {
-      "date": "2026-11-09",
-      "users": 0
-     },
      {
       "date": "2026-11-10",
       "users": 0
@@ -1150,6 +1140,10 @@
      },
      {
       "date": "2026-12-09",
+      "users": 0
+     },
+     {
+      "date": "2026-12-10",
       "users": 0
      }
     ],
@@ -1182,10 +1176,6 @@
     "site": "wealth",
     "daily": [
      {
-      "date": "2026-11-09",
-      "users": 0
-     },
-     {
       "date": "2026-11-10",
       "users": 0
      },
@@ -1303,6 +1293,10 @@
      },
      {
       "date": "2026-12-09",
+      "users": 0
+     },
+     {
+      "date": "2026-12-10",
       "users": 0
      }
     ],
@@ -1337,10 +1331,6 @@
     "site": "wealth",
     "daily": [
      {
-      "date": "2026-11-09",
-      "users": 0
-     },
-     {
       "date": "2026-11-10",
       "users": 0
      },
@@ -1458,6 +1448,10 @@
      },
      {
       "date": "2026-12-09",
+      "users": 0
+     },
+     {
+      "date": "2026-12-10",
       "users": 0
      }
     ],
@@ -1488,10 +1482,6 @@
     "site": "wealth",
     "daily": [
      {
-      "date": "2026-11-09",
-      "users": 0
-     },
-     {
       "date": "2026-11-10",
       "users": 0
      },
@@ -1609,6 +1599,10 @@
      },
      {
       "date": "2026-12-09",
+      "users": 0
+     },
+     {
+      "date": "2026-12-10",
       "users": 0
      }
     ],
@@ -1639,10 +1633,6 @@
     "site": "wealth",
     "daily": [
      {
-      "date": "2026-11-09",
-      "users": 0
-     },
-     {
       "date": "2026-11-10",
       "users": 0
      },
@@ -1760,6 +1750,10 @@
      },
      {
       "date": "2026-12-09",
+      "users": 0
+     },
+     {
+      "date": "2026-12-10",
       "users": 0
      }
     ],
@@ -1790,10 +1784,6 @@
     "site": "grow",
     "daily": [
      {
-      "date": "2026-11-09",
-      "users": 0
-     },
-     {
       "date": "2026-11-10",
       "users": 1
      },
@@ -1911,6 +1901,10 @@
      },
      {
       "date": "2026-12-09",
+      "users": 0
+     },
+     {
+      "date": "2026-12-10",
       "users": 0
      }
     ],
@@ -1941,10 +1935,6 @@
     "site": "grow",
     "daily": [
      {
-      "date": "2026-11-09",
-      "users": 0
-     },
-     {
       "date": "2026-11-10",
       "users": 0
      },
@@ -2063,6 +2053,10 @@
      {
       "date": "2026-12-09",
       "users": 0
+     },
+     {
+      "date": "2026-12-10",
+      "users": 0
      }
     ],
     "today": 0,
@@ -2088,17 +2082,29 @@
     ]
    }
   ],
-  "outbound_top": [],
-  "outbound_status": "empty",
+  "outbound_top": [
+   {
+    "domain": "staresto-create.github.io",
+    "clicks": 1,
+    "users": 1,
+    "pages": [
+     [
+      "/",
+      1
+     ]
+    ]
+   }
+  ],
+  "outbound_status": "ok",
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 354,
+    "users": 352,
     "signups": 0
    },
    {
     "label": "其他",
-    "users": 36,
+    "users": 35,
     "signups": 3
    },
    {
@@ -2116,7 +2122,7 @@
   "cards": [
    {
     "level": "red",
-    "what": "這 7 天有 186 個訪客，但 0 人留 Email",
+    "what": "這 7 天有 188 個訪客，但 0 人留 Email",
     "why": "訂閱入口可能壞了，或磁鐵完全沒吸引力",
     "action": "先測訂閱表單能不能送出",
     "link": "https://grow.walk2light.com/"
@@ -2131,7 +2137,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 10,
+     "users": 9,
      "signups": 0
     },
     {
@@ -2151,7 +2157,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 329,
+     "users": 331,
      "signups": 0
     },
     {
@@ -2163,7 +2169,7 @@
     {
      "ch": "自然搜尋(Google)",
      "raw": "Organic Search",
-     "users": 11,
+     "users": 10,
      "signups": 0
     },
     {
@@ -2197,8 +2203,8 @@
     {
      "name": "對話筆記",
      "path": "/articles/",
-     "views": 2,
-     "users": 2
+     "views": 1,
+     "users": 1
     },
     {
      "name": "孩子考差，先別急著安慰——你可以這樣說",
@@ -2229,19 +2235,19 @@
     {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
-     "views": 121,
-     "users": 122
+     "views": 120,
+     "users": 121
     },
     {
      "name": "一起變輕一點",
      "path": "/Fitness_challenge/",
-     "views": 88,
+     "views": 87,
      "users": 5
     },
     {
      "name": "個人習慣分析",
      "path": "/Fitness_challenge/person.html",
-     "views": 55,
+     "views": 53,
      "users": 2
     },
     {
@@ -2259,8 +2265,8 @@
     {
      "name": "從 0 到 1 學習地圖",
      "path": "/start/",
-     "views": 31,
-     "users": 31
+     "views": 33,
+     "users": 33
     },
     {
      "name": "投資總是賠錢？因為你還在追那隻「狗」——40 年不敗的底層邏輯",
@@ -2278,11 +2284,6 @@
   },
   "trend_site": {
    "grow": [
-    {
-     "date": "2026-11-09",
-     "users": 2,
-     "signups": 0
-    },
     {
      "date": "2026-11-10",
      "users": 1,
@@ -2427,14 +2428,14 @@
      "date": "2026-12-08",
      "users": 1,
      "signups": 0
+    },
+    {
+     "date": "2026-12-09",
+     "users": 1,
+     "signups": 0
     }
    ],
    "wealth": [
-    {
-     "date": "2026-11-09",
-     "users": 6,
-     "signups": 0
-    },
     {
      "date": "2026-11-10",
      "users": 6,
@@ -2579,6 +2580,11 @@
      "date": "2026-12-08",
      "users": 18,
      "signups": 0
+    },
+    {
+     "date": "2026-12-09",
+     "users": 13,
+     "signups": 0
     }
    ]
   },
@@ -2588,7 +2594,7 @@
     "signups30": 0,
     "signups7": 0,
     "signupsY": 0,
-    "users30": 19,
+    "users30": 18,
     "users7": 4,
     "rate7": 0.0
    },
@@ -2596,8 +2602,8 @@
     "signups30": 3,
     "signups7": 0,
     "signupsY": 0,
-    "users30": 400,
-    "users7": 182,
+    "users30": 407,
+    "users7": 184,
     "rate7": 0.0
    }
   }
