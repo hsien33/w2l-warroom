@@ -1,11 +1,11 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-09 02:11",
- "updated": "2026-12-09 02:11 台北",
+ "generatedAt": "2026-12-09 13:39",
+ "updated": "2026-12-09 13:39 台北",
  "yesterday_date": "2026-12-08",
  "yesterday": {
-  "users": 18,
-  "pv": 21,
+  "users": 19,
+  "pv": 22,
   "events": {
    "tool_engaged": 2,
    "tool_result": 2
@@ -19,14 +19,14 @@
     }
    },
    "wealth": {
-    "users": 17,
+    "users": 18,
     "events": {}
    }
   }
  },
  "d7": {
-  "users": 185,
-  "pv": 195,
+  "users": 186,
+  "pv": 196,
   "events": {
    "tool_engaged": 3,
    "tool_result": 3,
@@ -41,7 +41,7 @@
     }
    },
    "wealth": {
-    "users": 181,
+    "users": 182,
     "events": {
      "purchase_intent": 1
     }
@@ -49,16 +49,16 @@
   }
  },
  "d30": {
-  "users": 418,
-  "pv": 568,
+  "users": 419,
+  "pv": 569,
   "events": {
    "tool_engaged": 13,
    "tool_result": 13,
+   "outbound_placement": 1,
    "email_signup": 3,
    "magnet_delivered": 4,
-   "outbound_placement": 1,
-   "cta_click": 1,
-   "purchase_intent": 1
+   "purchase_intent": 1,
+   "cta_click": 1
   },
   "sites": {
    "grow": {
@@ -71,14 +71,14 @@
     }
    },
    "wealth": {
-    "users": 399,
+    "users": 400,
     "events": {
      "tool_engaged": 7,
      "tool_result": 7,
      "email_signup": 3,
      "magnet_delivered": 3,
-     "cta_click": 1,
-     "purchase_intent": 1
+     "purchase_intent": 1,
+     "cta_click": 1
     }
    }
   }
@@ -109,7 +109,7 @@
   "wealth": [
    {
     "step": "到站(活躍)",
-    "count": 181,
+    "count": 182,
     "rate": null
    },
    {
@@ -134,16 +134,16 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 496,
-   "users": 347,
+   "sessions": 504,
+   "users": 354,
    "signups": 0
   },
   {
    "source": "(not set)",
    "medium": "(not set)",
    "campaign": "(not set)",
-   "sessions": 20,
-   "users": 19,
+   "sessions": 18,
+   "users": 17,
    "signups": 0
   },
   {
@@ -375,7 +375,7 @@
   },
   {
    "date": "2026-12-08",
-   "users": 18,
+   "users": 19,
    "signups": 0
   }
  ],
@@ -702,10 +702,6 @@
      {
       "ch": "Organic Social",
       "users": 2
-     },
-     {
-      "ch": "Unassigned",
-      "users": 1
      }
     ],
     "engaged7": 2,
@@ -2097,12 +2093,12 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 347,
+    "users": 354,
     "signups": 0
    },
    {
     "label": "其他",
-    "users": 38,
+    "users": 36,
     "signups": 3
    },
    {
@@ -2120,7 +2116,7 @@
   "cards": [
    {
     "level": "red",
-    "what": "這 7 天有 185 個訪客，但 0 人留 Email",
+    "what": "這 7 天有 186 個訪客，但 0 人留 Email",
     "why": "訂閱入口可能壞了，或磁鐵完全沒吸引力",
     "action": "先測訂閱表單能不能送出",
     "link": "https://grow.walk2light.com/"
@@ -2147,7 +2143,7 @@
     {
      "ch": "未分類",
      "raw": "Unassigned",
-     "users": 2,
+     "users": 1,
      "signups": 0
     }
    ],
@@ -2155,13 +2151,13 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 322,
+     "users": 329,
      "signups": 0
     },
     {
      "ch": "未分類",
      "raw": "Unassigned",
-     "users": 16,
+     "users": 15,
      "signups": 0
     },
     {
@@ -2233,13 +2229,13 @@
     {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
-     "views": 120,
-     "users": 121
+     "views": 121,
+     "users": 122
     },
     {
      "name": "一起變輕一點",
      "path": "/Fitness_challenge/",
-     "views": 87,
+     "views": 88,
      "users": 5
     },
     {
@@ -2257,14 +2253,14 @@
     {
      "name": "頁面搬家了",
      "path": "/wp-json/oembed/1.0/embed",
-     "views": 36,
-     "users": 35
+     "views": 38,
+     "users": 37
     },
     {
      "name": "從 0 到 1 學習地圖",
      "path": "/start/",
-     "views": 30,
-     "users": 30
+     "views": 31,
+     "users": 31
     },
     {
      "name": "投資總是賠錢？因為你還在追那隻「狗」——40 年不敗的底層邏輯",
@@ -2581,7 +2577,7 @@
     },
     {
      "date": "2026-12-08",
-     "users": 17,
+     "users": 18,
      "signups": 0
     }
    ]
@@ -2600,8 +2596,8 @@
     "signups30": 3,
     "signups7": 0,
     "signupsY": 0,
-    "users30": 399,
-    "users7": 181,
+    "users30": 400,
+    "users7": 182,
     "rate7": 0.0
    }
   }
