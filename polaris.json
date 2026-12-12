@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-12 07:19",
- "updated": "2026-12-12 07:19 台北",
+ "generatedAt": "2026-12-12 22:43",
+ "updated": "2026-12-12 22:43 台北",
  "yesterday_date": "2026-12-11",
  "yesterday": {
   "users": 9,
@@ -43,33 +43,33 @@
   "users": 430,
   "pv": 574,
   "events": {
-   "cta_click": 1,
    "tool_engaged": 12,
    "tool_result": 12,
-   "magnet_delivered": 4,
    "email_signup": 3,
+   "magnet_delivered": 4,
    "outbound_placement": 1,
-   "purchase_intent": 1
+   "purchase_intent": 1,
+   "cta_click": 1
   },
   "sites": {
    "grow": {
     "users": 17,
     "events": {
-     "magnet_delivered": 1,
      "tool_engaged": 5,
      "tool_result": 5,
-     "outbound_placement": 1
+     "outbound_placement": 1,
+     "magnet_delivered": 1
     }
    },
    "wealth": {
     "users": 413,
     "events": {
-     "cta_click": 1,
      "tool_engaged": 7,
      "tool_result": 7,
      "email_signup": 3,
      "magnet_delivered": 3,
-     "purchase_intent": 1
+     "purchase_intent": 1,
+     "cta_click": 1
     }
    }
   }
@@ -125,8 +125,8 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 505,
-   "users": 352,
+   "sessions": 509,
+   "users": 355,
    "signups": 0
   },
   {
@@ -149,7 +149,7 @@
    "source": "google",
    "medium": "organic",
    "campaign": "(organic)",
-   "sessions": 9,
+   "sessions": 10,
    "users": 6,
    "signups": 0
   },
@@ -2096,7 +2096,7 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 352,
+    "users": 355,
     "signups": 0
    },
    {
@@ -2160,13 +2160,13 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 336,
+     "users": 339,
      "signups": 0
     },
     {
      "ch": "未分類",
      "raw": "Unassigned",
-     "users": 15,
+     "users": 16,
      "signups": 0
     },
     {
@@ -2238,8 +2238,8 @@
     {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
-     "views": 123,
-     "users": 124
+     "views": 125,
+     "users": 125
     },
     {
      "name": "一起變輕一點",
@@ -2268,8 +2268,8 @@
     {
      "name": "從 0 到 1 學習地圖",
      "path": "/start/",
-     "views": 33,
-     "users": 33
+     "views": 34,
+     "users": 34
     },
     {
      "name": "投資總是賠錢？因為你還在追那隻「狗」——40 年不敗的底層邏輯",
