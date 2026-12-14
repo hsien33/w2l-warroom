@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-14 05:23",
- "updated": "2026-12-14 05:23 台北",
+ "generatedAt": "2026-12-14 21:56",
+ "updated": "2026-12-14 21:56 台北",
  "yesterday_date": "2026-12-13",
  "yesterday": {
   "users": 11,
@@ -45,31 +45,31 @@
   "events": {
    "tool_engaged": 12,
    "tool_result": 12,
-   "cta_click": 1,
-   "purchase_intent": 1,
+   "outbound_placement": 1,
    "magnet_delivered": 3,
+   "cta_click": 1,
    "email_signup": 2,
-   "outbound_placement": 1
+   "purchase_intent": 1
   },
   "sites": {
    "grow": {
     "users": 19,
     "events": {
-     "magnet_delivered": 1,
      "tool_engaged": 5,
      "tool_result": 5,
-     "outbound_placement": 1
+     "outbound_placement": 1,
+     "magnet_delivered": 1
     }
    },
    "wealth": {
     "users": 407,
     "events": {
+     "cta_click": 1,
      "tool_engaged": 7,
      "tool_result": 7,
-     "cta_click": 1,
-     "purchase_intent": 1,
      "email_signup": 2,
-     "magnet_delivered": 2
+     "magnet_delivered": 2,
+     "purchase_intent": 1
     }
    }
   }
@@ -125,8 +125,8 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 501,
-   "users": 353,
+   "sessions": 508,
+   "users": 355,
    "signups": 0
   },
   {
@@ -519,14 +519,14 @@
      },
      {
       "date": "2026-12-14",
-      "users": 0
+      "users": 1
      }
     ],
-    "today": 0,
+    "today": 1,
     "d7": 4,
     "d30": 19,
     "d7_prev": 6,
-    "pv30": 20,
+    "pv30": 21,
     "outbound": [],
     "channels": [
      {
@@ -2092,7 +2092,7 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 353,
+    "users": 355,
     "signups": 0
    },
    {
@@ -2156,13 +2156,13 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 336,
+     "users": 338,
      "signups": 0
     },
     {
      "ch": "未分類",
      "raw": "Unassigned",
-     "users": 17,
+     "users": 16,
      "signups": 0
     },
     {
@@ -2234,13 +2234,13 @@
     {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
-     "views": 119,
-     "users": 119
+     "views": 120,
+     "users": 120
     },
     {
      "name": "一起變輕一點",
      "path": "/Fitness_challenge/",
-     "views": 81,
+     "views": 82,
      "users": 5
     },
     {
@@ -2258,8 +2258,8 @@
     {
      "name": "深度文章",
      "path": "/articles/",
-     "views": 37,
-     "users": 40
+     "views": 38,
+     "users": 41
     },
     {
      "name": "從 0 到 1 學習地圖",
