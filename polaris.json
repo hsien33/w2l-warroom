@@ -1,11 +1,11 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-17 01:06",
- "updated": "2026-12-17 01:06 台北",
+ "generatedAt": "2026-12-17 07:58",
+ "updated": "2026-12-17 07:58 台北",
  "yesterday_date": "2026-12-16",
  "yesterday": {
-  "users": 7,
-  "pv": 7,
+  "users": 8,
+  "pv": 8,
   "events": {
    "tool_engaged": 1,
    "tool_result": 1
@@ -19,49 +19,49 @@
     }
    },
    "wealth": {
-    "users": 5,
+    "users": 6,
     "events": {}
    }
   }
  },
  "d7": {
-  "users": 64,
-  "pv": 77,
+  "users": 65,
+  "pv": 78,
   "events": {
+   "tool_engaged": 1,
+   "tool_result": 1,
    "card_open": 1,
    "email_signup": 1,
-   "magnet_delivered": 1,
-   "tool_engaged": 1,
-   "tool_result": 1
+   "magnet_delivered": 1
   },
   "sites": {
    "grow": {
     "users": 6,
     "events": {
+     "tool_engaged": 1,
+     "tool_result": 1,
      "card_open": 1,
      "email_signup": 1,
-     "magnet_delivered": 1,
-     "tool_engaged": 1,
-     "tool_result": 1
+     "magnet_delivered": 1
     }
    },
    "wealth": {
-    "users": 58,
+    "users": 59,
     "events": {}
    }
   }
  },
  "d30": {
-  "users": 424,
-  "pv": 541,
+  "users": 425,
+  "pv": 542,
   "events": {
    "tool_engaged": 11,
    "tool_result": 11,
-   "card_open": 1,
-   "email_signup": 2,
    "magnet_delivered": 3,
+   "email_signup": 2,
    "purchase_intent": 1,
-   "cta_click": 1
+   "cta_click": 1,
+   "card_open": 1
   },
   "sites": {
    "grow": {
@@ -69,19 +69,19 @@
     "events": {
      "tool_engaged": 4,
      "tool_result": 4,
+     "magnet_delivered": 2,
      "card_open": 1,
-     "email_signup": 1,
-     "magnet_delivered": 2
+     "email_signup": 1
     }
    },
    "wealth": {
-    "users": 406,
+    "users": 407,
     "events": {
      "tool_engaged": 7,
      "tool_result": 7,
-     "purchase_intent": 1,
      "email_signup": 1,
      "magnet_delivered": 1,
+     "purchase_intent": 1,
      "cta_click": 1
     }
    }
@@ -113,7 +113,7 @@
   "wealth": [
    {
     "step": "到站(活躍)",
-    "count": 58,
+    "count": 59,
     "rate": null
    },
    {
@@ -138,8 +138,8 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 500,
-   "users": 351,
+   "sessions": 502,
+   "users": 353,
    "signups": 0
   },
   {
@@ -379,7 +379,7 @@
   },
   {
    "date": "2026-12-16",
-   "users": 7,
+   "users": 8,
    "signups": 0
   }
  ],
@@ -393,7 +393,7 @@
   {
    "status": "yellow",
    "label": "7日訂閱率",
-   "value": "1.6%",
+   "value": "1.5%",
    "advice": "偏低。CTA 往上移／首屏就給磁鐵入口。"
   },
   {
@@ -1953,7 +1953,7 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 351,
+    "users": 353,
     "signups": 0
    },
    {
@@ -2003,7 +2003,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 334,
+     "users": 336,
      "signups": 0
     },
     {
@@ -2075,8 +2075,8 @@
     {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
-     "views": 116,
-     "users": 119
+     "views": 117,
+     "users": 120
     },
     {
      "name": "一起變輕一點",
@@ -2105,8 +2105,8 @@
     {
      "name": "從 0 到 1 學習地圖",
      "path": "/start/",
-     "views": 30,
-     "users": 30
+     "views": 31,
+     "users": 31
     },
     {
      "name": "投資總是賠錢？因為你還在追那隻「狗」——40 年不敗的底層邏輯",
@@ -2423,7 +2423,7 @@
     },
     {
      "date": "2026-12-16",
-     "users": 5,
+     "users": 6,
      "signups": 0
     }
    ]
@@ -2442,8 +2442,8 @@
     "signups30": 1,
     "signups7": 0,
     "signupsY": 0,
-    "users30": 406,
-    "users7": 58,
+    "users30": 407,
+    "users7": 59,
     "rate7": 0.0
    }
   }
