@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-17 13:43",
- "updated": "2026-12-17 13:43 台北",
+ "generatedAt": "2026-12-17 20:54",
+ "updated": "2026-12-17 20:54 台北",
  "yesterday_date": "2026-12-16",
  "yesterday": {
   "users": 8,
@@ -57,11 +57,11 @@
   "events": {
    "tool_engaged": 11,
    "tool_result": 11,
-   "email_signup": 2,
    "magnet_delivered": 3,
-   "purchase_intent": 1,
+   "email_signup": 2,
+   "card_open": 1,
    "cta_click": 1,
-   "card_open": 1
+   "purchase_intent": 1
   },
   "sites": {
    "grow": {
@@ -81,8 +81,8 @@
      "tool_result": 7,
      "email_signup": 1,
      "magnet_delivered": 1,
-     "purchase_intent": 1,
-     "cta_click": 1
+     "cta_click": 1,
+     "purchase_intent": 1
     }
    }
   }
@@ -138,8 +138,8 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 505,
-   "users": 355,
+   "sessions": 508,
+   "users": 357,
    "signups": 0
   },
   {
@@ -178,8 +178,8 @@
    "source": "chatgpt.com",
    "medium": "ai-assistant",
    "campaign": "(ai-assistant)",
-   "sessions": 4,
-   "users": 3,
+   "sessions": 5,
+   "users": 4,
    "signups": 0
   },
   {
@@ -2104,12 +2104,12 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 355,
+    "users": 357,
     "signups": 0
    },
    {
     "label": "其他",
-    "users": 33,
+    "users": 34,
     "signups": 1
    },
    {
@@ -2154,7 +2154,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 338,
+     "users": 340,
      "signups": 0
     },
     {
@@ -2178,7 +2178,7 @@
     {
      "ch": "AI Assistant",
      "raw": "AI Assistant",
-     "users": 3,
+     "users": 4,
      "signups": 0
     }
    ]
@@ -2226,8 +2226,8 @@
     {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
-     "views": 117,
-     "users": 120
+     "views": 118,
+     "users": 121
     },
     {
      "name": "一起變輕一點",
@@ -2256,8 +2256,8 @@
     {
      "name": "從 0 到 1 學習地圖",
      "path": "/start/",
-     "views": 31,
-     "users": 31
+     "views": 32,
+     "users": 32
     },
     {
      "name": "投資總是賠錢？因為你還在追那隻「狗」——40 年不敗的底層邏輯",
@@ -2268,8 +2268,8 @@
     {
      "name": "看懂 ETF 的「身分證」：折溢價、追蹤誤差、內扣費用，買前自己學會",
      "path": "/articles/rookie-etf-factsheet/",
-     "views": 9,
-     "users": 10
+     "views": 10,
+     "users": 11
     }
    ]
   },
