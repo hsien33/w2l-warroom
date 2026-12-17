@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-17 07:58",
- "updated": "2026-12-17 07:58 台北",
+ "generatedAt": "2026-12-17 13:43",
+ "updated": "2026-12-17 13:43 台北",
  "yesterday_date": "2026-12-16",
  "yesterday": {
   "users": 8,
@@ -57,8 +57,8 @@
   "events": {
    "tool_engaged": 11,
    "tool_result": 11,
-   "magnet_delivered": 3,
    "email_signup": 2,
+   "magnet_delivered": 3,
    "purchase_intent": 1,
    "cta_click": 1,
    "card_open": 1
@@ -138,8 +138,8 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 502,
-   "users": 353,
+   "sessions": 505,
+   "users": 355,
    "signups": 0
   },
   {
@@ -685,19 +685,19 @@
      },
      {
       "date": "2026-12-17",
-      "users": 0
+      "users": 1
      }
     ],
-    "today": 0,
+    "today": 1,
     "d7": 3,
     "d30": 14,
     "d7_prev": 2,
-    "pv30": 14,
+    "pv30": 15,
     "outbound": [],
     "channels": [
      {
       "ch": "Direct",
-      "users": 14
+      "users": 15
      }
     ],
     "engaged7": 0,
@@ -1934,6 +1934,157 @@
     "badges": [
      "沉睡"
     ]
+   },
+   {
+    "slug": "fire-guide",
+    "site": "wealth",
+    "daily": [
+     {
+      "date": "2026-11-17",
+      "users": 0
+     },
+     {
+      "date": "2026-11-18",
+      "users": 0
+     },
+     {
+      "date": "2026-11-19",
+      "users": 0
+     },
+     {
+      "date": "2026-11-20",
+      "users": 0
+     },
+     {
+      "date": "2026-11-21",
+      "users": 0
+     },
+     {
+      "date": "2026-11-22",
+      "users": 0
+     },
+     {
+      "date": "2026-11-23",
+      "users": 0
+     },
+     {
+      "date": "2026-11-24",
+      "users": 0
+     },
+     {
+      "date": "2026-11-25",
+      "users": 0
+     },
+     {
+      "date": "2026-11-26",
+      "users": 0
+     },
+     {
+      "date": "2026-11-27",
+      "users": 0
+     },
+     {
+      "date": "2026-11-28",
+      "users": 0
+     },
+     {
+      "date": "2026-11-29",
+      "users": 0
+     },
+     {
+      "date": "2026-11-30",
+      "users": 0
+     },
+     {
+      "date": "2026-12-01",
+      "users": 0
+     },
+     {
+      "date": "2026-12-02",
+      "users": 0
+     },
+     {
+      "date": "2026-12-03",
+      "users": 0
+     },
+     {
+      "date": "2026-12-04",
+      "users": 0
+     },
+     {
+      "date": "2026-12-05",
+      "users": 0
+     },
+     {
+      "date": "2026-12-06",
+      "users": 0
+     },
+     {
+      "date": "2026-12-07",
+      "users": 0
+     },
+     {
+      "date": "2026-12-08",
+      "users": 0
+     },
+     {
+      "date": "2026-12-09",
+      "users": 0
+     },
+     {
+      "date": "2026-12-10",
+      "users": 0
+     },
+     {
+      "date": "2026-12-11",
+      "users": 0
+     },
+     {
+      "date": "2026-12-12",
+      "users": 0
+     },
+     {
+      "date": "2026-12-13",
+      "users": 0
+     },
+     {
+      "date": "2026-12-14",
+      "users": 0
+     },
+     {
+      "date": "2026-12-15",
+      "users": 0
+     },
+     {
+      "date": "2026-12-16",
+      "users": 0
+     },
+     {
+      "date": "2026-12-17",
+      "users": 1
+     }
+    ],
+    "today": 1,
+    "d7": 0,
+    "d30": 0,
+    "d7_prev": 0,
+    "pv30": 1,
+    "outbound": [],
+    "channels": [
+     {
+      "ch": "Direct",
+      "users": 1
+     }
+    ],
+    "engaged7": 0,
+    "result7": 0,
+    "emails30": 0,
+    "outbound30": 0,
+    "engage_rate": null,
+    "finish_rate": null,
+    "badges": [
+     "沉睡"
+    ]
    }
   ],
   "outbound_top": [
@@ -1953,7 +2104,7 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 353,
+    "users": 355,
     "signups": 0
    },
    {
@@ -2003,7 +2154,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 336,
+     "users": 338,
      "signups": 0
     },
     {
@@ -2081,20 +2232,20 @@
     {
      "name": "一起變輕一點",
      "path": "/Fitness_challenge/",
-     "views": 75,
+     "views": 76,
      "users": 5
+    },
+    {
+     "name": "個人習慣分析",
+     "path": "/Fitness_challenge/person.html",
+     "views": 41,
+     "users": 2
     },
     {
      "name": "頁面搬家了",
      "path": "/wp-json/oembed/1.0/embed",
      "views": 40,
      "users": 39
-    },
-    {
-     "name": "個人習慣分析",
-     "path": "/Fitness_challenge/person.html",
-     "views": 39,
-     "users": 2
     },
     {
      "name": "深度文章",
