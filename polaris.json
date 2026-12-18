@@ -1,11 +1,11 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-19 01:40",
- "updated": "2026-12-19 01:40 台北",
+ "generatedAt": "2026-12-19 05:54",
+ "updated": "2026-12-19 05:54 台北",
  "yesterday_date": "2026-12-18",
  "yesterday": {
-  "users": 15,
-  "pv": 20,
+  "users": 16,
+  "pv": 21,
   "events": {},
   "sites": {
    "grow": {
@@ -13,14 +13,14 @@
     "events": {}
    },
    "wealth": {
-    "users": 14,
+    "users": 15,
     "events": {}
    }
   }
  },
  "d7": {
-  "users": 70,
-  "pv": 83,
+  "users": 71,
+  "pv": 84,
   "events": {
    "card_open": 1,
    "email_signup": 1,
@@ -40,22 +40,22 @@
     }
    },
    "wealth": {
-    "users": 63,
+    "users": 64,
     "events": {}
    }
   }
  },
  "d30": {
-  "users": 426,
-  "pv": 536,
+  "users": 427,
+  "pv": 537,
   "events": {
-   "cta_click": 1,
+   "purchase_intent": 1,
    "card_open": 1,
    "email_signup": 2,
    "magnet_delivered": 3,
    "tool_engaged": 11,
    "tool_result": 11,
-   "purchase_intent": 1
+   "cta_click": 1
   },
   "sites": {
    "grow": {
@@ -69,12 +69,12 @@
     }
    },
    "wealth": {
-    "users": 407,
+    "users": 408,
     "events": {
-     "cta_click": 1,
+     "purchase_intent": 1,
      "tool_engaged": 7,
      "tool_result": 7,
-     "purchase_intent": 1,
+     "cta_click": 1,
      "email_signup": 1,
      "magnet_delivered": 1
     }
@@ -107,7 +107,7 @@
   "wealth": [
    {
     "step": "到站(活躍)",
-    "count": 63,
+    "count": 64,
     "rate": null
    },
    {
@@ -132,8 +132,8 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 498,
-   "users": 354,
+   "sessions": 500,
+   "users": 356,
    "signups": 0
   },
   {
@@ -373,7 +373,7 @@
   },
   {
    "date": "2026-12-18",
-   "users": 15,
+   "users": 16,
    "signups": 0
   }
  ],
@@ -397,7 +397,10 @@
    "advice": "多數訪客沒滑到 CTA → 把訂閱區塊往上搬／文章內嵌表單。"
   }
  ],
- "alerts": [],
+ "alerts": [
+  "光合作用 grow 連不上（URLError）",
+  "財富煉金術 www 連不上（URLError）"
+ ],
  "v2": {
   "tools": [
    {
@@ -2265,7 +2268,7 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 354,
+    "users": 356,
     "signups": 0
    },
    {
@@ -2315,7 +2318,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 336,
+     "users": 338,
      "signups": 0
     },
     {
@@ -2387,8 +2390,8 @@
     {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
-     "views": 120,
-     "users": 122
+     "views": 121,
+     "users": 123
     },
     {
      "name": "一起變輕一點",
@@ -2735,7 +2738,7 @@
     },
     {
      "date": "2026-12-18",
-     "users": 14,
+     "users": 15,
      "signups": 0
     }
    ]
@@ -2754,8 +2757,8 @@
     "signups30": 1,
     "signups7": 0,
     "signupsY": 0,
-    "users30": 407,
-    "users7": 63,
+    "users30": 408,
+    "users7": 64,
     "rate7": 0.0
    }
   }
