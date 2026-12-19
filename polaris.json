@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-19 05:54",
- "updated": "2026-12-19 05:54 台北",
+ "generatedAt": "2026-12-19 13:00",
+ "updated": "2026-12-19 13:00 台北",
  "yesterday_date": "2026-12-18",
  "yesterday": {
   "users": 16,
@@ -22,21 +22,21 @@
   "users": 71,
   "pv": 84,
   "events": {
+   "tool_engaged": 1,
+   "tool_result": 1,
    "card_open": 1,
    "email_signup": 1,
-   "magnet_delivered": 1,
-   "tool_engaged": 1,
-   "tool_result": 1
+   "magnet_delivered": 1
   },
   "sites": {
    "grow": {
     "users": 7,
     "events": {
+     "tool_engaged": 1,
+     "tool_result": 1,
      "card_open": 1,
      "email_signup": 1,
-     "magnet_delivered": 1,
-     "tool_engaged": 1,
-     "tool_result": 1
+     "magnet_delivered": 1
     }
    },
    "wealth": {
@@ -49,34 +49,34 @@
   "users": 427,
   "pv": 537,
   "events": {
-   "purchase_intent": 1,
-   "card_open": 1,
-   "email_signup": 2,
-   "magnet_delivered": 3,
    "tool_engaged": 11,
    "tool_result": 11,
-   "cta_click": 1
+   "magnet_delivered": 3,
+   "card_open": 1,
+   "email_signup": 2,
+   "cta_click": 1,
+   "purchase_intent": 1
   },
   "sites": {
    "grow": {
     "users": 19,
     "events": {
-     "card_open": 1,
-     "email_signup": 1,
-     "magnet_delivered": 2,
      "tool_engaged": 4,
-     "tool_result": 4
+     "tool_result": 4,
+     "magnet_delivered": 2,
+     "card_open": 1,
+     "email_signup": 1
     }
    },
    "wealth": {
     "users": 408,
     "events": {
-     "purchase_intent": 1,
      "tool_engaged": 7,
      "tool_result": 7,
      "cta_click": 1,
      "email_signup": 1,
-     "magnet_delivered": 1
+     "magnet_delivered": 1,
+     "purchase_intent": 1
     }
    }
   }
@@ -132,16 +132,16 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 500,
-   "users": 356,
+   "sessions": 502,
+   "users": 357,
    "signups": 0
   },
   {
    "source": "(not set)",
    "medium": "(not set)",
    "campaign": "(not set)",
-   "sessions": 20,
-   "users": 19,
+   "sessions": 19,
+   "users": 18,
    "signups": 0
   },
   {
@@ -397,10 +397,7 @@
    "advice": "多數訪客沒滑到 CTA → 把訂閱區塊往上搬／文章內嵌表單。"
   }
  ],
- "alerts": [
-  "光合作用 grow 連不上（URLError）",
-  "財富煉金術 www 連不上（URLError）"
- ],
+ "alerts": [],
  "v2": {
   "tools": [
    {
@@ -2268,12 +2265,12 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 356,
+    "users": 357,
     "signups": 0
    },
    {
     "label": "其他",
-    "users": 37,
+    "users": 36,
     "signups": 1
    },
    {
@@ -2318,13 +2315,13 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 338,
+     "users": 339,
      "signups": 0
     },
     {
      "ch": "未分類",
      "raw": "Unassigned",
-     "users": 18,
+     "users": 17,
      "signups": 0
     },
     {
@@ -2390,8 +2387,8 @@
     {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
-     "views": 121,
-     "users": 123
+     "views": 122,
+     "users": 124
     },
     {
      "name": "一起變輕一點",
