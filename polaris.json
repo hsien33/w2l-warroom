@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-20 12:51",
- "updated": "2026-12-20 12:51 台北",
+ "generatedAt": "2026-12-20 20:02",
+ "updated": "2026-12-20 20:02 台北",
  "yesterday_date": "2026-12-19",
  "yesterday": {
   "users": 13,
@@ -130,8 +130,8 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 504,
-   "users": 367,
+   "sessions": 507,
+   "users": 370,
    "signups": 0
   },
   {
@@ -151,19 +151,19 @@
    "signups": 0
   },
   {
+   "source": "w-alchemy.kit.com",
+   "medium": "referral",
+   "campaign": "(referral)",
+   "sessions": 8,
+   "users": 3,
+   "signups": 0
+  },
+  {
    "source": "chatgpt.com",
    "medium": "ai-assistant",
    "campaign": "(ai-assistant)",
    "sessions": 7,
    "users": 5,
-   "signups": 0
-  },
-  {
-   "source": "w-alchemy.kit.com",
-   "medium": "referral",
-   "campaign": "(referral)",
-   "sessions": 7,
-   "users": 3,
    "signups": 0
   },
   {
@@ -2263,7 +2263,7 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 367,
+    "users": 370,
     "signups": 0
    },
    {
@@ -2313,7 +2313,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 349,
+     "users": 352,
      "signups": 0
     },
     {
@@ -2385,8 +2385,8 @@
     {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
-     "views": 120,
-     "users": 123
+     "views": 122,
+     "users": 124
     },
     {
      "name": "一起變輕一點",
