@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-20 05:12",
- "updated": "2026-12-20 05:12 台北",
+ "generatedAt": "2026-12-20 12:51",
+ "updated": "2026-12-20 12:51 台北",
  "yesterday_date": "2026-12-19",
  "yesterday": {
   "users": 13,
@@ -49,21 +49,21 @@
   "users": 432,
   "pv": 528,
   "events": {
-   "tool_engaged": 10,
-   "tool_result": 10,
-   "cta_click": 1,
-   "magnet_delivered": 2,
    "card_open": 1,
    "email_signup": 1,
-   "purchase_intent": 1
+   "magnet_delivered": 2,
+   "tool_engaged": 10,
+   "tool_result": 10,
+   "purchase_intent": 1,
+   "cta_click": 1
   },
   "sites": {
    "grow": {
     "users": 19,
     "events": {
-     "magnet_delivered": 2,
      "card_open": 1,
      "email_signup": 1,
+     "magnet_delivered": 2,
      "tool_engaged": 4,
      "tool_result": 4
     }
@@ -73,8 +73,8 @@
     "events": {
      "tool_engaged": 6,
      "tool_result": 6,
-     "cta_click": 1,
-     "purchase_intent": 1
+     "purchase_intent": 1,
+     "cta_click": 1
     }
    }
   }
@@ -130,8 +130,8 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 500,
-   "users": 363,
+   "sessions": 504,
+   "users": 367,
    "signups": 0
   },
   {
@@ -2263,7 +2263,7 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 363,
+    "users": 367,
     "signups": 0
    },
    {
@@ -2313,7 +2313,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 345,
+     "users": 349,
      "signups": 0
     },
     {
@@ -2403,8 +2403,8 @@
     {
      "name": "從 0 到 1 學習地圖",
      "path": "/start/",
-     "views": 36,
-     "users": 36
+     "views": 37,
+     "users": 37
     },
     {
      "name": "個人習慣分析",
