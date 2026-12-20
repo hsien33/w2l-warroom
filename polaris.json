@@ -1,11 +1,11 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-21 01:14",
- "updated": "2026-12-21 01:14 台北",
+ "generatedAt": "2026-12-21 05:29",
+ "updated": "2026-12-21 05:29 台北",
  "yesterday_date": "2026-12-20",
  "yesterday": {
-  "users": 10,
-  "pv": 11,
+  "users": 12,
+  "pv": 13,
   "events": {},
   "sites": {
    "grow": {
@@ -13,46 +13,46 @@
     "events": {}
    },
    "wealth": {
-    "users": 10,
+    "users": 12,
     "events": {}
    }
   }
  },
  "d7": {
-  "users": 77,
-  "pv": 88,
+  "users": 79,
+  "pv": 90,
   "events": {
+   "tool_engaged": 1,
+   "tool_result": 1,
    "card_open": 1,
    "email_signup": 1,
-   "magnet_delivered": 1,
-   "tool_engaged": 1,
-   "tool_result": 1
+   "magnet_delivered": 1
   },
   "sites": {
    "grow": {
     "users": 6,
     "events": {
+     "tool_engaged": 1,
+     "tool_result": 1,
      "card_open": 1,
      "email_signup": 1,
-     "magnet_delivered": 1,
-     "tool_engaged": 1,
-     "tool_result": 1
+     "magnet_delivered": 1
     }
    },
    "wealth": {
-    "users": 71,
+    "users": 73,
     "events": {}
    }
   }
  },
  "d30": {
-  "users": 429,
-  "pv": 523,
+  "users": 431,
+  "pv": 525,
   "events": {
    "tool_engaged": 9,
    "tool_result": 9,
-   "magnet_delivered": 2,
    "purchase_intent": 1,
+   "magnet_delivered": 2,
    "card_open": 1,
    "email_signup": 1,
    "cta_click": 1
@@ -69,7 +69,7 @@
     }
    },
    "wealth": {
-    "users": 410,
+    "users": 412,
     "events": {
      "tool_engaged": 5,
      "tool_result": 5,
@@ -105,7 +105,7 @@
   "wealth": [
    {
     "step": "到站(活躍)",
-    "count": 71,
+    "count": 73,
     "rate": null
    },
    {
@@ -130,8 +130,8 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 495,
-   "users": 361,
+   "sessions": 498,
+   "users": 364,
    "signups": 0
   },
   {
@@ -371,7 +371,7 @@
   },
   {
    "date": "2026-12-20",
-   "users": 10,
+   "users": 12,
    "signups": 0
   }
  ],
@@ -2263,7 +2263,7 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 361,
+    "users": 364,
     "signups": 0
    },
    {
@@ -2321,7 +2321,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 343,
+     "users": 346,
      "signups": 0
     },
     {
@@ -2423,8 +2423,8 @@
     {
      "name": "深度文章",
      "path": "/articles/",
-     "views": 28,
-     "users": 31
+     "views": 29,
+     "users": 32
     },
     {
      "name": "投資總是賠錢？因為你還在追那隻「狗」——40 年不敗的底層邏輯",
@@ -2741,7 +2741,7 @@
     },
     {
      "date": "2026-12-20",
-     "users": 10,
+     "users": 12,
      "signups": 0
     }
    ]
@@ -2760,8 +2760,8 @@
     "signups30": 0,
     "signups7": 0,
     "signupsY": 0,
-    "users30": 410,
-    "users7": 71,
+    "users30": 412,
+    "users7": 73,
     "rate7": 0.0
    }
   }
