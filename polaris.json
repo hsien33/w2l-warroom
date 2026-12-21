@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-21 05:29",
- "updated": "2026-12-21 05:29 台北",
+ "generatedAt": "2026-12-21 13:27",
+ "updated": "2026-12-21 13:27 台北",
  "yesterday_date": "2026-12-20",
  "yesterday": {
   "users": 12,
@@ -22,21 +22,21 @@
   "users": 79,
   "pv": 90,
   "events": {
-   "tool_engaged": 1,
-   "tool_result": 1,
    "card_open": 1,
    "email_signup": 1,
-   "magnet_delivered": 1
+   "magnet_delivered": 1,
+   "tool_engaged": 1,
+   "tool_result": 1
   },
   "sites": {
    "grow": {
     "users": 6,
     "events": {
-     "tool_engaged": 1,
-     "tool_result": 1,
      "card_open": 1,
      "email_signup": 1,
-     "magnet_delivered": 1
+     "magnet_delivered": 1,
+     "tool_engaged": 1,
+     "tool_result": 1
     }
    },
    "wealth": {
@@ -51,10 +51,10 @@
   "events": {
    "tool_engaged": 9,
    "tool_result": 9,
-   "purchase_intent": 1,
-   "magnet_delivered": 2,
    "card_open": 1,
    "email_signup": 1,
+   "magnet_delivered": 2,
+   "purchase_intent": 1,
    "cta_click": 1
   },
   "sites": {
@@ -63,9 +63,9 @@
     "events": {
      "tool_engaged": 4,
      "tool_result": 4,
-     "magnet_delivered": 2,
      "card_open": 1,
-     "email_signup": 1
+     "email_signup": 1,
+     "magnet_delivered": 2
     }
    },
    "wealth": {
@@ -130,8 +130,8 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 498,
-   "users": 364,
+   "sessions": 504,
+   "users": 369,
    "signups": 0
   },
   {
@@ -1746,19 +1746,19 @@
      },
      {
       "date": "2026-12-21",
-      "users": 0
+      "users": 1
      }
     ],
-    "today": 0,
+    "today": 1,
     "d7": 0,
     "d30": 14,
     "d7_prev": 3,
-    "pv30": 17,
+    "pv30": 18,
     "outbound": [],
     "channels": [
      {
       "ch": "Direct",
-      "users": 9
+      "users": 10
      },
      {
       "ch": "Organic Search",
@@ -2263,7 +2263,7 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 364,
+    "users": 369,
     "signups": 0
    },
    {
@@ -2321,7 +2321,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 346,
+     "users": 351,
      "signups": 0
     },
     {
@@ -2393,8 +2393,8 @@
     {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
-     "views": 119,
-     "users": 121
+     "views": 120,
+     "users": 122
     },
     {
      "name": "一起變輕一點",
@@ -2411,8 +2411,8 @@
     {
      "name": "從 0 到 1 學習地圖",
      "path": "/start/",
-     "views": 36,
-     "users": 36
+     "views": 37,
+     "users": 37
     },
     {
      "name": "個人習慣分析",
