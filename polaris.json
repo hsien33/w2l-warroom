@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-21 13:27",
- "updated": "2026-12-21 13:27 台北",
+ "generatedAt": "2026-12-21 22:59",
+ "updated": "2026-12-21 22:59 台北",
  "yesterday_date": "2026-12-20",
  "yesterday": {
   "users": 12,
@@ -54,8 +54,8 @@
    "card_open": 1,
    "email_signup": 1,
    "magnet_delivered": 2,
-   "purchase_intent": 1,
-   "cta_click": 1
+   "cta_click": 1,
+   "purchase_intent": 1
   },
   "sites": {
    "grow": {
@@ -71,10 +71,10 @@
    "wealth": {
     "users": 412,
     "events": {
+     "cta_click": 1,
      "tool_engaged": 5,
      "tool_result": 5,
-     "purchase_intent": 1,
-     "cta_click": 1
+     "purchase_intent": 1
     }
    }
   }
@@ -130,8 +130,8 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 504,
-   "users": 369,
+   "sessions": 514,
+   "users": 376,
    "signups": 0
   },
   {
@@ -524,19 +524,19 @@
      },
      {
       "date": "2026-12-21",
-      "users": 0
+      "users": 1
      }
     ],
-    "today": 0,
+    "today": 1,
     "d7": 6,
     "d30": 13,
     "d7_prev": 1,
-    "pv30": 13,
+    "pv30": 14,
     "outbound": [],
     "channels": [
      {
       "ch": "Direct",
-      "users": 13
+      "users": 14
      }
     ],
     "engaged7": 0,
@@ -977,14 +977,14 @@
      },
      {
       "date": "2026-12-21",
-      "users": 0
+      "users": 1
      }
     ],
-    "today": 0,
+    "today": 1,
     "d7": 1,
     "d30": 15,
     "d7_prev": 4,
-    "pv30": 16,
+    "pv30": 17,
     "outbound": [],
     "channels": [
      {
@@ -2209,19 +2209,19 @@
      },
      {
       "date": "2026-12-21",
-      "users": 0
+      "users": 1
      }
     ],
-    "today": 0,
+    "today": 1,
     "d7": 0,
     "d30": 1,
     "d7_prev": 0,
-    "pv30": 1,
+    "pv30": 2,
     "outbound": [],
     "channels": [
      {
       "ch": "Direct",
-      "users": 1
+      "users": 2
      }
     ],
     "engaged7": 0,
@@ -2263,7 +2263,7 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 369,
+    "users": 376,
     "signups": 0
    },
    {
@@ -2321,7 +2321,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 351,
+     "users": 358,
      "signups": 0
     },
     {
@@ -2393,13 +2393,13 @@
     {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
-     "views": 120,
-     "users": 122
+     "views": 122,
+     "users": 124
     },
     {
      "name": "一起變輕一點",
      "path": "/Fitness_challenge/",
-     "views": 61,
+     "views": 62,
      "users": 4
     },
     {
@@ -2411,13 +2411,13 @@
     {
      "name": "從 0 到 1 學習地圖",
      "path": "/start/",
-     "views": 37,
-     "users": 37
+     "views": 38,
+     "users": 38
     },
     {
      "name": "個人習慣分析",
      "path": "/Fitness_challenge/person.html",
-     "views": 34,
+     "views": 35,
      "users": 2
     },
     {
@@ -2435,8 +2435,8 @@
     {
      "name": "看懂 ETF 的「身分證」：折溢價、追蹤誤差、內扣費用，買前自己學會",
      "path": "/articles/rookie-etf-factsheet/",
-     "views": 11,
-     "users": 12
+     "views": 12,
+     "users": 13
     }
    ]
   },
