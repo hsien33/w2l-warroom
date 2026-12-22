@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-22 06:34",
- "updated": "2026-12-22 06:34 台北",
+ "generatedAt": "2026-12-22 14:38",
+ "updated": "2026-12-22 14:38 台北",
  "yesterday_date": "2026-12-21",
  "yesterday": {
   "users": 19,
@@ -43,21 +43,21 @@
   "users": 443,
   "pv": 535,
   "events": {
-   "magnet_delivered": 2,
    "tool_engaged": 8,
    "tool_result": 8,
-   "card_open": 1,
-   "email_signup": 1,
    "purchase_intent": 1,
-   "cta_click": 1
+   "magnet_delivered": 2,
+   "cta_click": 1,
+   "card_open": 1,
+   "email_signup": 1
   },
   "sites": {
    "grow": {
     "users": 19,
     "events": {
-     "magnet_delivered": 2,
      "tool_engaged": 4,
      "tool_result": 4,
+     "magnet_delivered": 2,
      "card_open": 1,
      "email_signup": 1
     }
@@ -65,9 +65,9 @@
    "wealth": {
     "users": 424,
     "events": {
+     "purchase_intent": 1,
      "tool_engaged": 4,
      "tool_result": 4,
-     "purchase_intent": 1,
      "cta_click": 1
     }
    }
@@ -124,8 +124,8 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 516,
-   "users": 379,
+   "sessions": 522,
+   "users": 385,
    "signups": 0
   },
   {
@@ -2261,7 +2261,7 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 379,
+    "users": 385,
     "signups": 0
    },
    {
@@ -2319,7 +2319,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 361,
+     "users": 367,
      "signups": 0
     },
     {
@@ -2391,8 +2391,8 @@
     {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
-     "views": 120,
-     "users": 123
+     "views": 121,
+     "users": 124
     },
     {
      "name": "一起變輕一點",
@@ -2409,8 +2409,8 @@
     {
      "name": "從 0 到 1 學習地圖",
      "path": "/start/",
-     "views": 37,
-     "users": 37
+     "views": 39,
+     "users": 39
     },
     {
      "name": "個人習慣分析",
@@ -2431,8 +2431,8 @@
      "users": 12
     },
     {
-     "name": "看懂 ETF 的「身分證」：折溢價、追蹤誤差、內扣費用，買前自己學會",
-     "path": "/articles/rookie-etf-factsheet/",
+     "name": "住在 3,000 萬的房子裡，卻不敢買貴一點的藥——退休現金流終極系",
+     "path": "/articles/ep09-retirement-endgame/",
      "views": 12,
      "users": 13
     }
