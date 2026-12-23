@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-23 06:58",
- "updated": "2026-12-23 06:58 台北",
+ "generatedAt": "2026-12-23 13:52",
+ "updated": "2026-12-23 13:52 台北",
  "yesterday_date": "2026-12-22",
  "yesterday": {
   "users": 17,
@@ -43,21 +43,21 @@
   "users": 450,
   "pv": 539,
   "events": {
+   "magnet_delivered": 2,
    "tool_engaged": 7,
    "tool_result": 7,
    "cta_click": 1,
-   "magnet_delivered": 2,
+   "purchase_intent": 1,
    "card_open": 1,
-   "email_signup": 1,
-   "purchase_intent": 1
+   "email_signup": 1
   },
   "sites": {
    "grow": {
     "users": 20,
     "events": {
+     "magnet_delivered": 2,
      "tool_engaged": 4,
      "tool_result": 4,
-     "magnet_delivered": 2,
      "card_open": 1,
      "email_signup": 1
     }
@@ -66,9 +66,9 @@
     "users": 430,
     "events": {
      "cta_click": 1,
+     "purchase_intent": 1,
      "tool_engaged": 3,
-     "tool_result": 3,
-     "purchase_intent": 1
+     "tool_result": 3
     }
    }
   }
@@ -124,8 +124,8 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 524,
-   "users": 385,
+   "sessions": 527,
+   "users": 387,
    "signups": 0
   },
   {
@@ -193,6 +193,14 @@
    "signups": 1
   },
   {
+   "source": "serpcraft.online",
+   "medium": "referral",
+   "campaign": "(referral)",
+   "sessions": 2,
+   "users": 2,
+   "signups": 0
+  },
+  {
    "source": "tw.search.yahoo.com",
    "medium": "referral",
    "campaign": "(referral)",
@@ -202,14 +210,6 @@
   },
   {
    "source": "facebook.com",
-   "medium": "referral",
-   "campaign": "(referral)",
-   "sessions": 1,
-   "users": 1,
-   "signups": 0
-  },
-  {
-   "source": "serpcraft.online",
    "medium": "referral",
    "campaign": "(referral)",
    "sessions": 1,
@@ -518,19 +518,19 @@
      },
      {
       "date": "2026-12-23",
-      "users": 0
+      "users": 1
      }
     ],
-    "today": 0,
+    "today": 1,
     "d7": 7,
     "d30": 14,
     "d7_prev": 1,
-    "pv30": 14,
+    "pv30": 15,
     "outbound": [],
     "channels": [
      {
       "ch": "Direct",
-      "users": 14
+      "users": 15
      }
     ],
     "engaged7": 0,
@@ -1134,7 +1134,7 @@
     "d7": 1,
     "d30": 16,
     "d7_prev": 4,
-    "pv30": 18,
+    "pv30": 19,
     "outbound": [],
     "channels": [
      {
@@ -2261,12 +2261,12 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 385,
+    "users": 387,
     "signups": 0
    },
    {
     "label": "其他",
-    "users": 36,
+    "users": 37,
     "signups": 0
    },
    {
@@ -2319,7 +2319,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 366,
+     "users": 368,
      "signups": 0
     },
     {
@@ -2335,14 +2335,14 @@
      "signups": 0
     },
     {
-     "ch": "AI Assistant",
-     "raw": "AI Assistant",
-     "users": 5,
+     "ch": "別的網站連來",
+     "raw": "Referral",
+     "users": 6,
      "signups": 0
     },
     {
-     "ch": "別的網站連來",
-     "raw": "Referral",
+     "ch": "AI Assistant",
+     "raw": "AI Assistant",
      "users": 5,
      "signups": 0
     }
@@ -2391,8 +2391,8 @@
     {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
-     "views": 122,
-     "users": 125
+     "views": 124,
+     "users": 127
     },
     {
      "name": "一起變輕一點",
