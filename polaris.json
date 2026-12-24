@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-24 09:23",
- "updated": "2026-12-24 09:23 台北",
+ "generatedAt": "2026-12-24 18:11",
+ "updated": "2026-12-24 18:11 台北",
  "yesterday_date": "2026-12-23",
  "yesterday": {
   "users": 14,
@@ -40,10 +40,10 @@
    "tool_engaged": 4,
    "tool_result": 4,
    "purchase_intent": 1,
-   "cta_click": 1,
    "card_open": 1,
    "email_signup": 1,
-   "magnet_delivered": 2
+   "magnet_delivered": 2,
+   "cta_click": 1
   },
   "sites": {
    "grow": {
@@ -116,16 +116,16 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 528,
-   "users": 390,
+   "sessions": 537,
+   "users": 397,
    "signups": 0
   },
   {
    "source": "(not set)",
    "medium": "(not set)",
    "campaign": "(not set)",
-   "sessions": 21,
-   "users": 20,
+   "sessions": 20,
+   "users": 19,
    "signups": 0
   },
   {
@@ -2248,12 +2248,12 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 390,
+    "users": 397,
     "signups": 0
    },
    {
     "label": "其他",
-    "users": 37,
+    "users": 36,
     "signups": 0
    },
    {
@@ -2286,7 +2286,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 12,
+     "users": 14,
      "signups": 0
     },
     {
@@ -2306,7 +2306,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 371,
+     "users": 376,
      "signups": 0
     },
     {
@@ -2340,8 +2340,8 @@
     {
      "name": "光合作用",
      "path": "/",
-     "views": 8,
-     "users": 6
+     "views": 10,
+     "users": 8
     },
     {
      "name": "手機幾歲給才對？我把湧進來反對我的學生留言，一則一則看完了",
@@ -2378,8 +2378,8 @@
     {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
-     "views": 121,
-     "users": 126
+     "views": 124,
+     "users": 129
     },
     {
      "name": "一起變輕一點",
