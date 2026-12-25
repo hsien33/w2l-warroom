@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-25 02:41",
- "updated": "2026-12-25 02:41 台北",
+ "generatedAt": "2026-12-25 09:16",
+ "updated": "2026-12-25 09:16 台北",
  "yesterday_date": "2026-12-24",
  "yesterday": {
   "users": 16,
@@ -37,10 +37,10 @@
   "users": 459,
   "pv": 534,
   "events": {
-   "purchase_intent": 1,
+   "cta_click": 1,
    "tool_engaged": 4,
    "tool_result": 4,
-   "cta_click": 1,
+   "purchase_intent": 1,
    "card_open": 1,
    "email_signup": 1,
    "magnet_delivered": 1
@@ -59,8 +59,8 @@
    "wealth": {
     "users": 438,
     "events": {
-     "purchase_intent": 1,
-     "cta_click": 1
+     "cta_click": 1,
+     "purchase_intent": 1
     }
    }
   }
@@ -116,8 +116,8 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 530,
-   "users": 396,
+   "sessions": 532,
+   "users": 397,
    "signups": 0
   },
   {
@@ -381,10 +381,7 @@
    "advice": "多數訪客沒滑到 CTA → 把訂閱區塊往上搬／文章內嵌表單。"
   }
  ],
- "alerts": [
-  "光合作用 grow 連不上（URLError）",
-  "財富煉金術 www 連不上（URLError）"
- ],
+ "alerts": [],
  "v2": {
   "tools": [
    {
@@ -972,19 +969,19 @@
      },
      {
       "date": "2026-12-25",
-      "users": 0
+      "users": 1
      }
     ],
-    "today": 0,
+    "today": 1,
     "d7": 2,
     "d30": 14,
     "d7_prev": 0,
-    "pv30": 14,
+    "pv30": 15,
     "outbound": [],
     "channels": [
      {
       "ch": "Direct",
-      "users": 11
+      "users": 12
      },
      {
       "ch": "Referral",
@@ -2251,7 +2248,7 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 396,
+    "users": 397,
     "signups": 0
    },
    {
@@ -2309,7 +2306,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 377,
+     "users": 378,
      "signups": 0
     },
     {
