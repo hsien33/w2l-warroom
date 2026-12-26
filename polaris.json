@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-26 09:06",
- "updated": "2026-12-26 09:06 台北",
+ "generatedAt": "2026-12-26 17:48",
+ "updated": "2026-12-26 17:48 台北",
  "yesterday_date": "2026-12-25",
  "yesterday": {
   "users": 8,
@@ -55,32 +55,32 @@
   "users": 456,
   "pv": 535,
   "events": {
-   "tool_engaged": 6,
-   "tool_result": 6,
-   "cta_click": 1,
    "card_open": 1,
    "email_signup": 1,
    "magnet_delivered": 1,
+   "cta_click": 1,
+   "tool_engaged": 6,
+   "tool_result": 6,
    "purchase_intent": 1
   },
   "sites": {
    "grow": {
     "users": 21,
     "events": {
-     "tool_engaged": 5,
-     "tool_result": 5,
      "card_open": 1,
      "email_signup": 1,
-     "magnet_delivered": 1
+     "magnet_delivered": 1,
+     "tool_engaged": 5,
+     "tool_result": 5
     }
    },
    "wealth": {
     "users": 435,
     "events": {
      "cta_click": 1,
+     "purchase_intent": 1,
      "tool_engaged": 1,
-     "tool_result": 1,
-     "purchase_intent": 1
+     "tool_result": 1
     }
    }
   }
@@ -136,8 +136,8 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 524,
-   "users": 393,
+   "sessions": 526,
+   "users": 395,
    "signups": 0
   },
   {
@@ -2426,7 +2426,7 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 393,
+    "users": 395,
     "signups": 0
    },
    {
@@ -2484,7 +2484,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 375,
+     "users": 377,
      "signups": 0
     },
     {
