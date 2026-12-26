@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-26 02:40",
- "updated": "2026-12-26 02:40 台北",
+ "generatedAt": "2026-12-26 09:06",
+ "updated": "2026-12-26 09:06 台北",
  "yesterday_date": "2026-12-25",
  "yesterday": {
   "users": 8,
@@ -55,13 +55,13 @@
   "users": 456,
   "pv": 535,
   "events": {
-   "cta_click": 1,
    "tool_engaged": 6,
    "tool_result": 6,
-   "purchase_intent": 1,
+   "cta_click": 1,
    "card_open": 1,
    "email_signup": 1,
-   "magnet_delivered": 1
+   "magnet_delivered": 1,
+   "purchase_intent": 1
   },
   "sites": {
    "grow": {
@@ -78,9 +78,9 @@
     "users": 435,
     "events": {
      "cta_click": 1,
-     "purchase_intent": 1,
      "tool_engaged": 1,
-     "tool_result": 1
+     "tool_result": 1,
+     "purchase_intent": 1
     }
    }
   }
@@ -136,8 +136,8 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 523,
-   "users": 392,
+   "sessions": 524,
+   "users": 393,
    "signups": 0
   },
   {
@@ -530,19 +530,19 @@
      },
      {
       "date": "2026-12-26",
-      "users": 0
+      "users": 1
      }
     ],
-    "today": 0,
+    "today": 1,
     "d7": 4,
     "d30": 16,
     "d7_prev": 0,
-    "pv30": 16,
+    "pv30": 17,
     "outbound": [],
     "channels": [
      {
       "ch": "Direct",
-      "users": 12
+      "users": 13
      },
      {
       "ch": "Organic Search",
@@ -1762,19 +1762,19 @@
      },
      {
       "date": "2026-12-26",
-      "users": 0
+      "users": 1
      }
     ],
-    "today": 0,
+    "today": 1,
     "d7": 1,
     "d30": 1,
     "d7_prev": 0,
-    "pv30": 1,
+    "pv30": 2,
     "outbound": [],
     "channels": [
      {
       "ch": "Organic Social",
-      "users": 1
+      "users": 2
      }
     ],
     "engaged7": 1,
@@ -2426,7 +2426,7 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 392,
+    "users": 393,
     "signups": 0
    },
    {
@@ -2470,7 +2470,7 @@
     {
      "ch": "社群(IG/FB)",
      "raw": "Organic Social",
-     "users": 5,
+     "users": 6,
      "signups": 1
     },
     {
@@ -2484,7 +2484,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 374,
+     "users": 375,
      "signups": 0
     },
     {
