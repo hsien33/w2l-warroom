@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-27 13:39",
- "updated": "2026-12-27 13:39 台北",
+ "generatedAt": "2026-12-27 21:04",
+ "updated": "2026-12-27 21:04 台北",
  "yesterday_date": "2026-12-26",
  "yesterday": {
   "users": 8,
@@ -54,11 +54,11 @@
   "events": {
    "tool_engaged": 7,
    "tool_result": 7,
-   "purchase_intent": 1,
+   "cta_click": 1,
    "card_open": 1,
    "email_signup": 1,
    "magnet_delivered": 1,
-   "cta_click": 1
+   "purchase_intent": 1
   },
   "sites": {
    "grow": {
@@ -74,10 +74,10 @@
    "wealth": {
     "users": 432,
     "events": {
-     "purchase_intent": 1,
      "cta_click": 1,
      "tool_engaged": 1,
-     "tool_result": 1
+     "tool_result": 1,
+     "purchase_intent": 1
     }
    }
   }
@@ -133,8 +133,8 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 521,
-   "users": 396,
+   "sessions": 522,
+   "users": 397,
    "signups": 0
   },
   {
@@ -2423,7 +2423,7 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 396,
+    "users": 397,
     "signups": 0
    },
    {
@@ -2481,7 +2481,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 379,
+     "users": 380,
      "signups": 0
     },
     {
@@ -2553,8 +2553,8 @@
     {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
-     "views": 116,
-     "users": 119
+     "views": 117,
+     "users": 120
     },
     {
      "name": "一起變輕一點",
