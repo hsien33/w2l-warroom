@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-27 05:43",
- "updated": "2026-12-27 05:43 台北",
+ "generatedAt": "2026-12-27 13:39",
+ "updated": "2026-12-27 13:39 台北",
  "yesterday_date": "2026-12-26",
  "yesterday": {
   "users": 8,
@@ -54,10 +54,10 @@
   "events": {
    "tool_engaged": 7,
    "tool_result": 7,
+   "purchase_intent": 1,
    "card_open": 1,
    "email_signup": 1,
    "magnet_delivered": 1,
-   "purchase_intent": 1,
    "cta_click": 1
   },
   "sites": {
@@ -75,9 +75,9 @@
     "users": 432,
     "events": {
      "purchase_intent": 1,
+     "cta_click": 1,
      "tool_engaged": 1,
-     "tool_result": 1,
-     "cta_click": 1
+     "tool_result": 1
     }
    }
   }
@@ -133,8 +133,8 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 518,
-   "users": 393,
+   "sessions": 521,
+   "users": 396,
    "signups": 0
   },
   {
@@ -2423,7 +2423,7 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 393,
+    "users": 396,
     "signups": 0
    },
    {
@@ -2481,7 +2481,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 376,
+     "users": 379,
      "signups": 0
     },
     {
@@ -2559,14 +2559,14 @@
     {
      "name": "一起變輕一點",
      "path": "/Fitness_challenge/",
-     "views": 53,
+     "views": 55,
      "users": 3
     },
     {
      "name": "從 0 到 1 學習地圖",
      "path": "/start/",
-     "views": 40,
-     "users": 40
+     "views": 41,
+     "users": 41
     },
     {
      "name": "頁面搬家了",
@@ -2577,14 +2577,14 @@
     {
      "name": "個人習慣分析",
      "path": "/Fitness_challenge/person.html",
-     "views": 31,
+     "views": 34,
      "users": 2
     },
     {
      "name": "深度文章",
      "path": "/articles/",
-     "views": 25,
-     "users": 28
+     "views": 26,
+     "users": 29
     },
     {
      "name": "住在 3,000 萬的房子裡，卻不敢買貴一點的藥——退休現金流終極系",
