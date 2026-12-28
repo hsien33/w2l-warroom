@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-28 03:40",
- "updated": "2026-12-28 03:40 台北",
+ "generatedAt": "2026-12-28 08:59",
+ "updated": "2026-12-28 08:59 台北",
  "yesterday_date": "2026-12-27",
  "yesterday": {
   "users": 9,
@@ -46,13 +46,13 @@
   "users": 453,
   "pv": 526,
   "events": {
-   "purchase_intent": 1,
-   "cta_click": 1,
    "tool_engaged": 7,
    "tool_result": 7,
+   "cta_click": 1,
    "card_open": 1,
    "email_signup": 1,
-   "magnet_delivered": 1
+   "magnet_delivered": 1,
+   "purchase_intent": 1
   },
   "sites": {
    "grow": {
@@ -68,10 +68,10 @@
    "wealth": {
     "users": 433,
     "events": {
-     "purchase_intent": 1,
      "cta_click": 1,
      "tool_engaged": 1,
-     "tool_result": 1
+     "tool_result": 1,
+     "purchase_intent": 1
     }
    }
   }
@@ -127,8 +127,8 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 512,
-   "users": 393,
+   "sessions": 513,
+   "users": 394,
    "signups": 0
   },
   {
@@ -680,19 +680,19 @@
      },
      {
       "date": "2026-12-28",
-      "users": 0
+      "users": 1
      }
     ],
-    "today": 0,
+    "today": 1,
     "d7": 3,
     "d30": 14,
     "d7_prev": 6,
-    "pv30": 14,
+    "pv30": 15,
     "outbound": [],
     "channels": [
      {
       "ch": "Direct",
-      "users": 14
+      "users": 15
      }
     ],
     "engaged7": 0,
@@ -2413,7 +2413,7 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 393,
+    "users": 394,
     "signups": 0
    },
    {
@@ -2471,7 +2471,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 377,
+     "users": 378,
      "signups": 0
     },
     {
