@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-28 08:59",
- "updated": "2026-12-28 08:59 台北",
+ "generatedAt": "2026-12-28 19:15",
+ "updated": "2026-12-28 19:15 台北",
  "yesterday_date": "2026-12-27",
  "yesterday": {
   "users": 9,
@@ -48,11 +48,11 @@
   "events": {
    "tool_engaged": 7,
    "tool_result": 7,
-   "cta_click": 1,
    "card_open": 1,
    "email_signup": 1,
    "magnet_delivered": 1,
-   "purchase_intent": 1
+   "purchase_intent": 1,
+   "cta_click": 1
   },
   "sites": {
    "grow": {
@@ -68,10 +68,10 @@
    "wealth": {
     "users": 433,
     "events": {
-     "cta_click": 1,
      "tool_engaged": 1,
      "tool_result": 1,
-     "purchase_intent": 1
+     "purchase_intent": 1,
+     "cta_click": 1
     }
    }
   }
@@ -127,23 +127,23 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 513,
-   "users": 394,
+   "sessions": 524,
+   "users": 398,
    "signups": 0
   },
   {
    "source": "(not set)",
    "medium": "(not set)",
    "campaign": "(not set)",
-   "sessions": 19,
-   "users": 18,
+   "sessions": 20,
+   "users": 19,
    "signups": 0
   },
   {
    "source": "google",
    "medium": "organic",
    "campaign": "(organic)",
-   "sessions": 12,
+   "sessions": 13,
    "users": 3,
    "signups": 0
   },
@@ -2413,12 +2413,12 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 394,
+    "users": 398,
     "signups": 0
    },
    {
     "label": "其他",
-    "users": 32,
+    "users": 33,
     "signups": 0
    },
    {
@@ -2471,7 +2471,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 378,
+     "users": 382,
      "signups": 0
     },
     {
@@ -2543,13 +2543,13 @@
     {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
-     "views": 117,
-     "users": 120
+     "views": 118,
+     "users": 121
     },
     {
      "name": "一起變輕一點",
      "path": "/Fitness_challenge/",
-     "views": 52,
+     "views": 54,
      "users": 3
     },
     {
@@ -2567,14 +2567,14 @@
     {
      "name": "個人習慣分析",
      "path": "/Fitness_challenge/person.html",
-     "views": 31,
+     "views": 32,
      "users": 1
     },
     {
      "name": "深度文章",
      "path": "/articles/",
-     "views": 25,
-     "users": 28
+     "views": 26,
+     "users": 29
     },
     {
      "name": "住在 3,000 萬的房子裡，卻不敢買貴一點的藥——退休現金流終極系",
