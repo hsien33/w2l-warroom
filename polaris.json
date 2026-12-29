@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-29 06:21",
- "updated": "2026-12-29 06:21 台北",
+ "generatedAt": "2026-12-29 14:58",
+ "updated": "2026-12-29 14:58 台北",
  "yesterday_date": "2026-12-28",
  "yesterday": {
   "users": 10,
@@ -48,11 +48,11 @@
   "events": {
    "tool_engaged": 7,
    "tool_result": 7,
-   "purchase_intent": 1,
-   "cta_click": 1,
    "card_open": 1,
    "email_signup": 1,
-   "magnet_delivered": 1
+   "magnet_delivered": 1,
+   "cta_click": 1,
+   "purchase_intent": 1
   },
   "sites": {
    "grow": {
@@ -68,10 +68,10 @@
    "wealth": {
     "users": 430,
     "events": {
-     "purchase_intent": 1,
-     "cta_click": 1,
      "tool_engaged": 1,
-     "tool_result": 1
+     "tool_result": 1,
+     "cta_click": 1,
+     "purchase_intent": 1
     }
    }
   }
@@ -127,23 +127,23 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 512,
-   "users": 393,
+   "sessions": 513,
+   "users": 394,
    "signups": 0
   },
   {
    "source": "(not set)",
    "medium": "(not set)",
    "campaign": "(not set)",
-   "sessions": 20,
-   "users": 19,
+   "sessions": 19,
+   "users": 18,
    "signups": 0
   },
   {
    "source": "google",
    "medium": "organic",
    "campaign": "(organic)",
-   "sessions": 13,
+   "sessions": 14,
    "users": 3,
    "signups": 0
   },
@@ -2413,12 +2413,12 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 393,
+    "users": 394,
     "signups": 0
    },
    {
     "label": "其他",
-    "users": 33,
+    "users": 32,
     "signups": 0
    },
    {
@@ -2471,7 +2471,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 376,
+     "users": 377,
      "signups": 0
     },
     {
@@ -2543,13 +2543,13 @@
     {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
-     "views": 117,
-     "users": 120
+     "views": 118,
+     "users": 121
     },
     {
      "name": "一起變輕一點",
      "path": "/Fitness_challenge/",
-     "views": 52,
+     "views": 53,
      "users": 3
     },
     {
