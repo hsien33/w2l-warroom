@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-30 14:09",
- "updated": "2026-12-30 14:09 台北",
+ "generatedAt": "2026-12-30 22:21",
+ "updated": "2026-12-30 22:21 台北",
  "yesterday_date": "2026-12-29",
  "yesterday": {
   "users": 14,
@@ -48,10 +48,10 @@
   "events": {
    "tool_engaged": 7,
    "tool_result": 7,
-   "purchase_intent": 1,
    "card_open": 1,
    "email_signup": 1,
-   "magnet_delivered": 1
+   "magnet_delivered": 1,
+   "purchase_intent": 1
   },
   "sites": {
    "grow": {
@@ -125,24 +125,24 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 515,
-   "users": 402,
-   "signups": 0
-  },
-  {
-   "source": "(not set)",
-   "medium": "(not set)",
-   "campaign": "(not set)",
-   "sessions": 16,
-   "users": 16,
+   "sessions": 527,
+   "users": 410,
    "signups": 0
   },
   {
    "source": "google",
    "medium": "organic",
    "campaign": "(organic)",
-   "sessions": 15,
+   "sessions": 18,
    "users": 3,
+   "signups": 0
+  },
+  {
+   "source": "(not set)",
+   "medium": "(not set)",
+   "campaign": "(not set)",
+   "sessions": 17,
+   "users": 17,
    "signups": 0
   },
   {
@@ -390,7 +390,10 @@
    "advice": "多數訪客沒滑到 CTA → 把訂閱區塊往上搬／文章內嵌表單。"
   }
  ],
- "alerts": [],
+ "alerts": [
+  "光合作用 grow 連不上（URLError）",
+  "財富煉金術 www 連不上（URLError）"
+ ],
  "v2": {
   "tools": [
    {
@@ -2407,12 +2410,12 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 402,
+    "users": 410,
     "signups": 0
    },
    {
     "label": "其他",
-    "users": 29,
+    "users": 30,
     "signups": 0
    },
    {
@@ -2465,13 +2468,13 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 383,
+     "users": 388,
      "signups": 0
     },
     {
      "ch": "未分類",
      "raw": "Unassigned",
-     "users": 15,
+     "users": 16,
      "signups": 0
     },
     {
@@ -2537,20 +2540,20 @@
     {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
-     "views": 122,
-     "users": 125
+     "views": 124,
+     "users": 127
     },
     {
      "name": "一起變輕一點",
      "path": "/Fitness_challenge/",
-     "views": 48,
+     "views": 49,
      "users": 3
     },
     {
      "name": "從 0 到 1 學習地圖",
      "path": "/start/",
-     "views": 40,
-     "users": 40
+     "views": 42,
+     "users": 43
     },
     {
      "name": "頁面搬家了",
