@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-31 05:16",
- "updated": "2026-12-31 05:16 台北",
+ "generatedAt": "2026-12-31 14:07",
+ "updated": "2026-12-31 14:07 台北",
  "yesterday_date": "2026-12-30",
  "yesterday": {
   "users": 12,
@@ -67,9 +67,9 @@
    "wealth": {
     "users": 432,
     "events": {
-     "purchase_intent": 1,
      "tool_engaged": 1,
-     "tool_result": 1
+     "tool_result": 1,
+     "purchase_intent": 1
     }
    }
   }
@@ -125,8 +125,16 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 507,
-   "users": 401,
+   "sessions": 510,
+   "users": 403,
+   "signups": 0
+  },
+  {
+   "source": "(not set)",
+   "medium": "(not set)",
+   "campaign": "(not set)",
+   "sessions": 18,
+   "users": 18,
    "signups": 0
   },
   {
@@ -135,14 +143,6 @@
    "campaign": "(organic)",
    "sessions": 18,
    "users": 3,
-   "signups": 0
-  },
-  {
-   "source": "(not set)",
-   "medium": "(not set)",
-   "campaign": "(not set)",
-   "sessions": 17,
-   "users": 17,
    "signups": 0
   },
   {
@@ -2407,12 +2407,12 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 401,
+    "users": 403,
     "signups": 0
    },
    {
     "label": "其他",
-    "users": 30,
+    "users": 31,
     "signups": 0
    },
    {
@@ -2465,13 +2465,13 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 379,
+     "users": 381,
      "signups": 0
     },
     {
      "ch": "未分類",
      "raw": "Unassigned",
-     "users": 16,
+     "users": 17,
      "signups": 0
     },
     {
@@ -2543,20 +2543,20 @@
     {
      "name": "從 0 到 1 學習地圖",
      "path": "/start/",
-     "views": 40,
-     "users": 41
+     "views": 41,
+     "users": 42
+    },
+    {
+     "name": "一起變輕一點",
+     "path": "/Fitness_challenge/",
+     "views": 41,
+     "users": 3
     },
     {
      "name": "頁面搬家了",
      "path": "/wp-json/oembed/1.0/embed",
      "views": 38,
      "users": 38
-    },
-    {
-     "name": "一起變輕一點",
-     "path": "/Fitness_challenge/",
-     "views": 37,
-     "users": 3
     },
     {
      "name": "深度文章",
@@ -2567,7 +2567,7 @@
     {
      "name": "個人習慣分析",
      "path": "/Fitness_challenge/person.html",
-     "views": 20,
+     "views": 22,
      "users": 1
     },
     {
