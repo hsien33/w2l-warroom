@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "generatedAt": "2027-01-01 05:20",
- "updated": "2027-01-01 05:20 台北",
+ "generatedAt": "2027-01-01 14:43",
+ "updated": "2027-01-01 14:43 台北",
  "yesterday_date": "2026-12-31",
  "yesterday": {
   "users": 8,
@@ -125,16 +125,8 @@
    "source": "(direct)",
    "medium": "(none)",
    "campaign": "(direct)",
-   "sessions": 499,
-   "users": 402,
-   "signups": 0
-  },
-  {
-   "source": "(not set)",
-   "medium": "(not set)",
-   "campaign": "(not set)",
-   "sessions": 18,
-   "users": 18,
+   "sessions": 508,
+   "users": 407,
    "signups": 0
   },
   {
@@ -143,6 +135,14 @@
    "campaign": "(organic)",
    "sessions": 18,
    "users": 3,
+   "signups": 0
+  },
+  {
+   "source": "(not set)",
+   "medium": "(not set)",
+   "campaign": "(not set)",
+   "sessions": 17,
+   "users": 17,
    "signups": 0
   },
   {
@@ -170,6 +170,14 @@
    "signups": 0
   },
   {
+   "source": "w-alchemy.kit.com",
+   "medium": "referral",
+   "campaign": "(referral)",
+   "sessions": 3,
+   "users": 1,
+   "signups": 0
+  },
+  {
    "source": "ig",
    "medium": "bio",
    "campaign": "magnet-talkrescue",
@@ -191,14 +199,6 @@
    "campaign": "(referral)",
    "sessions": 2,
    "users": 2,
-   "signups": 0
-  },
-  {
-   "source": "w-alchemy.kit.com",
-   "medium": "referral",
-   "campaign": "(referral)",
-   "sessions": 2,
-   "users": 1,
    "signups": 0
   },
   {
@@ -519,19 +519,19 @@
      },
      {
       "date": "2027-01-01",
-      "users": 0
+      "users": 1
      }
     ],
-    "today": 0,
+    "today": 1,
     "d7": 3,
     "d30": 14,
     "d7_prev": 5,
-    "pv30": 14,
+    "pv30": 15,
     "outbound": [],
     "channels": [
      {
       "ch": "Direct",
-      "users": 14
+      "users": 15
      }
     ],
     "engaged7": 0,
@@ -2407,12 +2407,12 @@
   "sources4": [
    {
     "label": "直接輸入網址",
-    "users": 402,
+    "users": 407,
     "signups": 0
    },
    {
     "label": "其他",
-    "users": 31,
+    "users": 30,
     "signups": 0
    },
    {
@@ -2465,7 +2465,7 @@
     {
      "ch": "直接輸入網址",
      "raw": "Direct",
-     "users": 378,
+     "users": 383,
      "signups": 0
     },
     {
@@ -2537,8 +2537,8 @@
     {
      "name": "ETF・FIRE 財務自由與資產配置的白話投資教學",
      "path": "/",
-     "views": 119,
-     "users": 122
+     "views": 122,
+     "users": 124
     },
     {
      "name": "從 0 到 1 學習地圖",
@@ -2547,21 +2547,21 @@
      "users": 42
     },
     {
+     "name": "一起變輕一點",
+     "path": "/Fitness_challenge/",
+     "views": 40,
+     "users": 3
+    },
+    {
      "name": "頁面搬家了",
      "path": "/wp-json/oembed/1.0/embed",
      "views": 38,
      "users": 38
     },
     {
-     "name": "一起變輕一點",
-     "path": "/Fitness_challenge/",
-     "views": 37,
-     "users": 3
-    },
-    {
      "name": "個人習慣分析",
      "path": "/Fitness_challenge/person.html",
-     "views": 21,
+     "views": 23,
      "users": 1
     },
     {
